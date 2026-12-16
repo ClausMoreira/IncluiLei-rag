@@ -1,3 +1,5 @@
+"""Configurações do projeto, lidas do arquivo .env ou das variáveis de ambiente."""
+
 from pathlib import Path
 from typing import Literal, Self
 
@@ -20,6 +22,10 @@ class Config(BaseSettings):
 
     # O padrão é o modelo local: se ninguém configurar nada, nenhuma pergunta sai do computador.
     provedor: Literal["ollama", "gemini"] = "ollama"
+
+    # Endereço e modelo do Ollama, que roda neste computador.
+    url_ollama: str = "http://127.0.0.1:11434"
+    modelo_local: str = "qwen3.5:4b"
 
     # SecretStr esconde o valor em mensagens de erro e em prints.
     chave_gemini: SecretStr | None = None

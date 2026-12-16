@@ -38,6 +38,13 @@ uv sync
 uv run pytest
 ```
 
+Para medir se o modelo local roda bem no seu computador, instale o [Ollama](https://ollama.com), baixe o modelo e rode o diagnóstico:
+
+```bash
+ollama pull qwen3.5:4b
+uv run python -m incluilei.diagnostico
+```
+
 ## Estrutura
 
 | Pasta | Conteúdo |

@@ -6,6 +6,8 @@ readme = "README.md"
 authors = [{ name = "Claus Moreira" }]
 requires-python = ">=3.12,<3.14"
 dependencies = [
+    "httpx",
+    "psutil",
     "pydantic-settings",
 ]
 
