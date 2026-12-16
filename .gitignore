@@ -1,0 +1,22 @@
+# Segredos: nunca vão para o GitHub
+.env
+.env.*
+!.env.example
+
+# Ambiente e arquivos gerados pelo Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Arquivos gerados pelo projeto, que podem ser refeitos
+dados/indice/
+modelos/
+
+# Editor e sistema operacional
+.vscode/
+.DS_Store
+Thumbs.db
