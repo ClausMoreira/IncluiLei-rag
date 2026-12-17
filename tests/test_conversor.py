@@ -4,11 +4,12 @@ from datetime import date, datetime
 
 import pytest
 
-from incluilei import conversor
+from incluilei import okf
 from incluilei.coletor import Registro
-from incluilei.conversor import PASTA_OKF, converter, ler_arquivo
+from incluilei.conversor import converter
 from incluilei.estrutura import ErroDeEstrutura
 from incluilei.normas import Norma, carregar_normas
+from incluilei.okf import PASTA_OKF, ler_arquivo
 
 PAGINA = """<p>LEI Nº 8.899, DE 29 DE JUNHO DE 1994</p><p>Concede passe livre.</p>
 <p>Art. 1º É concedido passe livre.</p><p>Art. 2º Regulamento.</p><p>Art. 3º Vigência.</p>"""
@@ -35,9 +36,7 @@ REGISTRO = Registro(
 def rodar(tmp_path, monkeypatch):
     """Converte a norma em uma pasta de teste, com um relógio que anda uma hora por vez."""
     horas = iter(range(1, 24))
-    monkeypatch.setattr(
-        conversor, "agora", lambda: datetime(2026, 12, 17, next(horas)).astimezone()
-    )
+    monkeypatch.setattr(okf, "agora", lambda: datetime(2026, 12, 17, next(horas)).astimezone())
 
     def converter_pagina(pagina=PAGINA, norma=NORMA, revisei=False):
         (tmp_path / REGISTRO.arquivo).write_text(pagina, encoding="utf-8")

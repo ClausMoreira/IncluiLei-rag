@@ -42,6 +42,11 @@ def test_redacao_nova_na_mesma_linha_nao_ganha_rotulo_antigo():
     assert ler_paragrafos(html) == ["II - novo; (Incluído pela Lei nº 1)"]
 
 
+def test_ordinal_riscado_por_engano_continua_valendo():
+    html = "<p>§ 2 <s> º </s> Por ocasião do Decreto n <s>º</s> 7.999</p><p><s>§ 3 º Antigo</s></p>"
+    assert ler_paragrafos(html) == ["§ 2º Por ocasião do Decreto nº 7.999"]
+
+
 @pytest.mark.parametrize(
     ("original", "esperado"),
     [

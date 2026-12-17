@@ -63,6 +63,7 @@ class Norma(BaseModel):
     fonte: Literal["congresso", "pagina-salva"] = "congresso"
     conferida_em: date | None = None
     artigos: list[str] = []
+    vigora_desde: date | None = None
     valida_ate: date | None = None
     alertas: list[Alerta] = []
     correcoes: list[Correcao] = []
@@ -119,6 +120,8 @@ def carregar_normas(arquivo: Path = ARQUIVO_NORMAS) -> list[Norma]:
 def avisos(norma: Norma, hoje: date) -> list[str]:
     """Reúne o que alguém precisa saber antes de confiar no texto da norma."""
     lista = [f"Arts. {', '.join(a.artigos)}: {a.texto}" for a in norma.alertas]
+    if norma.vigora_desde and hoje < norma.vigora_desde:
+        lista.append(f"Só vale a partir de {norma.vigora_desde:%d/%m/%Y}.")
     if norma.valida_ate is not None:
         verbo = "Valeu" if norma.valida_ate < hoje else "Vale"
         lista.append(f"{verbo} até {norma.valida_ate:%d/%m/%Y}.")

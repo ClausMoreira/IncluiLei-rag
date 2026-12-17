@@ -133,3 +133,59 @@ Registramos aqui o que deu errado, o que nos surpreendeu e o que mudamos por cau
 - **O que aconteceu:** ao procurar itens repetidos, vimos que a compilação do Congresso traz dois incisos II no art. 3º-A da Lei 12.764/2012. O segundo é o III, como está na lei publicada.
 - **O que mudamos:** criamos um registro de correções, com o texto original, o motivo e a fonte. Se o Congresso arrumar o erro, o programa avisa que a correção não serve mais.
 - **O que levamos:** corrigir às claras protege mais do que corrigir em silêncio.
+
+## Passo 6: fichas por assunto
+
+### Um programa pode conferir o que a IA escreveu
+
+- **O que aconteceu:** os rascunhos das fichas foram escritos com IA. Pedir para a mesma IA dizer se estão certos não seria uma conferência.
+- **O que mudamos:** cada regra traz um trecho literal da lei, e o programa procura o trecho na norma. A citação também sai do programa: ele acha o parágrafo e o inciso, e ninguém digita isso à mão.
+- **O que levamos:** quando a IA gera, a conferência precisa ser feita por algo que não dependa dela. E o que o programa não consegue conferir, o sentido da frase, fica com uma pessoa.
+
+### Nossa conferência do passo 5 tinha um ponto cego
+
+- **O que aconteceu:** contamos as palavras e nada havia se perdido. Ao ler os artigos para escrever as fichas, vimos "§ 2 Por ocasião", sem o "º". O Planalto riscou por engano só o símbolo em 16 lugares do Decreto 6.214/2007, e a nossa contagem ignorava símbolos.
+- **O que mudamos:** o leitor mantém o "º" riscado quando o número ao lado continua valendo.
+- **O que levamos:** toda verificação ignora alguma coisa. Vale anotar o que ela não vê e olhar uma amostra com os próprios olhos.
+
+### Dizer o que não sabemos também é conteúdo
+
+- **O que aconteceu:** ao escrever a ficha do passe livre, percebemos que a lei e o decreto não dizem qual renda é considerada carente. Isso está em normas do ministério, fora da nossa base.
+- **O que mudamos:** toda ficha tem uma parte com o que ela não responde.
+- **O que levamos:** em um RAG, a lacuna declarada evita que o modelo preencha o espaço com um palpite.
+
+### Frase certa, ficha errada: o erro estava no que faltava
+
+- **O que aconteceu:** todas as fichas passaram na conferência automática. Em uma segunda leitura, regra por regra, achamos problemas em 8 das 12. Quase nenhuma frase contrariava a lei. O que faltava era uma condição: a isenção de IOF, por exemplo, exige também habilitação para dirigir carro adaptado.
+- **O que mudamos:** completamos as regras e passamos a comparar cada uma com o artigo inteiro, e não só com o trecho citado.
+- **O que levamos:** um trecho verdadeiro não prova que a regra está completa. Em direito, a exceção pesa tanto quanto a regra.
+
+### Nosso próprio resumo não pode servir de prova
+
+- **O que aconteceu:** a regra sobre provas físicas citava como prova um alerta escrito por nós, com o rótulo de "decisão do STF". Era a nossa palavra sustentando a nossa palavra.
+- **O que mudamos:** a regra agora cita também o texto do decreto, e o alerta aparece como "nosso resumo da decisão do STF".
+- **O que levamos:** quem lê precisa saber o que é fonte oficial e o que é explicação nossa.
+
+### A segunda revisão só funcionou quando mudamos o método
+
+- **O que aconteceu:** depois da primeira correção, demos as fichas como boas. Em uma nova revisão, ainda faltavam condições em 6 das 12, como o registro biométrico do BPC e o imposto cobrado de quem vende o carro antes do prazo.
+- **O que mudamos:** antes, partíamos da frase e víamos se o trecho a sustentava. Agora partimos do artigo: listamos cada parágrafo que a ficha não cita e perguntamos se a falta dele prejudica alguém. O programa também passou a mostrar a frase que introduz cada inciso.
+- **O que levamos:** conferir o que está escrito não revela o que não está. Repetir o mesmo método repete o mesmo ponto cego.
+
+### A terceira revisão achou o que estava fora da base
+
+- **O que aconteceu:** as duas primeiras revisões compararam as fichas com a nossa própria base. Na terceira, partimos de situações reais e de buscas por leis e decisões recentes. Achamos problemas em 10 das 12 fichas. A do BPC esquecia o benefício do idoso na conta da renda. A do serviço público ignorava uma decisão do STF de 2022. E uma emenda à Constituição, publicada três dias antes, mudava o BPC.
+- **O que mudamos:** a base passou de 27 para 31 normas, ganhou dois artigos e três alertas de decisões do STF, e as fichas passaram de 96 para 110 regras.
+- **O que levamos:** uma ficha pode estar fiel à base e mesmo assim errada, se a base estiver incompleta. Em um RAG, atualizar o acervo faz parte da qualidade da resposta.
+
+### O texto já estava no computador, mas não na base
+
+- **O que aconteceu:** o arquivo da Constituição que coletamos já trazia a Emenda 143. Ela não aparecia porque o art. 195 não estava na lista de artigos que entram.
+- **O que mudamos:** incluímos o art. 195 da Constituição e o art. 420 da Lei Complementar 214/2025.
+- **O que levamos:** todo recorte é uma decisão que envelhece. Vale rever a lista de artigos junto com a das normas.
+
+### Uma decisão citada escondia a falta de outra
+
+- **O que aconteceu:** o programa exigia a decisão do STF por norma. Se a ficha citasse uma decisão sobre um artigo, ele não percebia que faltava a de outro artigo da mesma lei.
+- **O que mudamos:** a conferência agora é feita artigo por artigo.
+- **O que levamos:** uma verificação ampla demais passa a impressão de segurança sem dar segurança.

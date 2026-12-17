@@ -2,7 +2,7 @@
 
 ## Lista de normas
 
-O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, com o link oficial de cada uma. São 27, divididas em oito assuntos.
+O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, com o link oficial de cada uma. São 31, divididas em oito assuntos.
 
 - Das normas muito longas, como a Constituição e o Regulamento da Previdência, entram só os artigos que tratam do tema.
 - Leis que só alteram outras ficam de fora, porque a mudança já aparece na norma alterada.
@@ -61,6 +61,25 @@ uv run python -m incluilei.conversor --revisei lei-8899-1994
 ```
 
 A norma passa a `stable`. Se o texto mudar em uma coleta futura, ela volta a `draft`, porque ninguém revisou o texto novo.
+
+## Fichas por assunto
+
+Uma pergunta simples pode depender de várias normas. A ficha do BPC, por exemplo, junta a Lei Orgânica da Assistência Social e o Decreto 6.214/2007. As fichas são escritas em `fichas.toml` e viram arquivos em `okf/fichas/`.
+
+Os rascunhos são escritos com apoio de IA, então o programa confere cada um:
+
+- **Toda regra tem prova.** Ela traz um trecho copiado da norma. O programa procura esse trecho e monta a citação com artigo, parágrafo e inciso.
+- **Todo número precisa estar na lei.** Um prazo, uma idade ou uma porcentagem que não aparece no trecho derruba a ficha.
+- **Decisão do STF não pode ser esquecida.** Se um artigo citado tem decisão registrada, a ficha precisa citar a decisão.
+- **A ficha diz o que não responde**, para o assistente não completar com invenção.
+
+O programa garante que o trecho existe. Só uma pessoa garante que a frase simples diz a mesma coisa que ele. Por isso, a ficha nasce como `draft` e só entra na busca depois da revisão:
+
+```bash
+uv run python -m incluilei.fichas --revisei bpc passe-livre
+```
+
+Se a lei mudar e o trecho sumir, a ficha é recusada. Se o texto da ficha mudar, ela volta a `draft`.
 
 ## O que não vai para o GitHub
 

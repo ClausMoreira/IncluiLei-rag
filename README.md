@@ -25,7 +25,7 @@ O IncluiLei usa RAG (geração aumentada por recuperação): primeiro busca os t
 - [x] Lista das normas
 - [x] Coleta das normas
 - [x] Normas em OKF
-- [ ] Fichas por assunto em OKF
+- [x] Fichas por assunto em OKF
 - [ ] Busca e perguntas de teste
 - [ ] Respostas com citação
 - [ ] Avaliação
@@ -62,6 +62,12 @@ uv run python -m incluilei.conversor
 ```
 
 O resultado fica em [dados/okf/](dados/okf/index.md), com um arquivo por norma.
+
+Para montar as fichas por assunto e conferir cada regra com o texto da lei:
+
+```bash
+uv run python -m incluilei.fichas
+```
 
 ## Resultados até aqui
 

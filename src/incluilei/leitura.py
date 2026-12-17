@@ -42,7 +42,7 @@ def limpar(texto: str) -> str:
     texto = re.sub(r"###.*?@@@\.?", "", texto)
     texto = " ".join(texto.split())
     texto = re.sub(r"(?<=\d)o\b", "º", texto)  # "1o" vira "1º"
-    texto = re.sub(r"(?<=\d) (?=[º°])", "", texto)
+    texto = re.sub(r"(?<=\d) (?=[º°])|(?<=\bn) (?=[º°])", "", texto)
     texto = re.sub(r"(?<=[º°]) (?=-[A-Z]\b)", "", texto)
     texto = NUMERO_DA_NORMA.sub(lambda m: f"{m[1]} {'nºs' if m[2] == 'os' else 'nº'} ", texto)
     texto = re.sub(r"\s+([,;:])", r"\1", texto)
@@ -60,7 +60,9 @@ class _Paragrafo:
         self.riscado = ""
 
     def juntar(self, texto: str, riscado: bool) -> None:
-        if riscado:
+        # O Planalto às vezes risca só o "º" de um número que continua valendo.
+        simbolo_solto = texto.strip() in ("º", "ª") and re.search(r"(\d|\bn)\s*$", self.vigente)
+        if riscado and not simbolo_solto:
             self.riscado += texto
         else:
             self.vigente += texto

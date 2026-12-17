@@ -66,6 +66,12 @@ def test_aviso_muda_quando_o_prazo_acaba():
     assert avisos(norma, date(2027, 1, 1)) == ["Valeu até 31/12/2026."]
 
 
+def test_avisa_quando_a_norma_ainda_nao_vale():
+    norma = Norma(**LBI, vigora_desde=date(2026, 12, 26))
+    assert avisos(norma, date(2026, 12, 25)) == ["Só vale a partir de 26/12/2026."]
+    assert avisos(norma, date(2026, 12, 26)) == []
+
+
 def test_avisa_quando_a_comparacao_com_o_planalto_fica_antiga():
     norma = Norma(**LBI)
     assert avisos(norma, date(2027, 3, 16)) == []
@@ -77,3 +83,4 @@ def test_lista_real_avisa_sobre_o_ipi_e_o_stf():
     assert normas["lei-8989-1995"].valida_ate == date(2026, 12, 31)
     assert normas["lei-complementar-214-2025"].alertas[0].artigos == ["149", "150"]
     assert normas["decreto-9508-2018"].alertas[0].artigos == ["3", "4"]
+    assert [a.artigos for a in normas["lei-8112-1990"].alertas] == [["5"], ["98"]]

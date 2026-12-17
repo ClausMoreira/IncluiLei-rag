@@ -16,7 +16,7 @@ sources:
   x-incluilei-sha256: 9dbc3e70472ea22b750570aa63f6fe4742f7d66a3b1da8b7f166debe70a757e2
 generated:
   by: incluilei-conversor/0.1.0
-  at: '2026-12-16T22:16:45-03:00'
+  at: '2026-12-16T23:40:21-03:00'
 x-incluilei-citacao: Lei Complementar nº 214/2025
 x-incluilei-urn: urn:lex:br:federal:lei.complementar:2025-01-16;214
 x-incluilei-artigos:
@@ -31,13 +31,14 @@ x-incluilei-artigos:
 - '153'
 - '154'
 - '155'
+- '420'
 ---
 
 # Lei Complementar nº 214/2025: Alíquota zero ou reduzida de IBS e CBS
 
 Institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS); cria o Comitê Gestor do IBS e altera a legislação tributária.
 
-Nesta base estão só os arts. 131, 132, 144, 145, 149, 150, 151, 152, 153, 154, 155.
+Nesta base estão só os arts. 131, 132, 144, 145, 149, 150, 151, 152, 153, 154, 155, 420.
 
 ## LIVRO I DO IMPOSTO SOBRE BENS E SERVIÇOS (IBS) E DA CONTRIBUIÇÃO SOCIALSOBRE BENS E SERVIÇOS (CBS) > TÍTULO IV DOS REGIMES DIFERENCIADOS DO IBS E DA CBS > CAPÍTULO III DA REDUÇÃO EM SESSENTA POR CENTO DAS ALÍQUOTAS DO IBS E DA CBS > Seção IV Dos Dispositivos Médicos
 
@@ -258,3 +259,13 @@ a) para a seguradora, nos casos de perda total ou desaparecimento por furto ou r
 b) em virtude do falecimento do beneficiário;
 
 II – alienação fiduciária do automóvel em garantia.
+
+## LIVRO II DO IMPOSTO SELETIVO > TÍTULO II DAS NORMAS GERAIS DO IMPOSTO SELETIVO > CAPÍTULO IV DAS ALÍQUOTAS > Seção I Dos Veículos
+
+### Art. 420
+
+A alíquota do Imposto Seletivo fica reduzida a zero para veículos que sejam destinados a adquirentes cujo direito ao benefício do regime diferenciado de que trata o art. 149 desta Lei Complementar haja sido reconhecido pela RFB, nos termos do art. 153.
+
+§ 1º No caso de o adquirente ser pessoa referida no inciso II do caput do art. 149 desta Lei Complementar, a redução de alíquota de que trata o caput alcança veículo cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções, não seja superior a R$ 200.000,00 (duzentos mil reais).
+
+§ 2º Observado o disposto no § 1º, aplicam-se ao Imposto Seletivo, no que couber, as disposições aplicáveis ao regime diferenciado de que trata a Seção VII do Capítulo IV do Título IV do Livro I, inclusive em relação à alienação do veículo e ao intervalo para a fruição do benefício.

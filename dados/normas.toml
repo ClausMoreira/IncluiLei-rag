@@ -10,6 +10,7 @@
 #     estava em dia. O portal não avisa quando um texto está atrasado.
 # fonte = "pagina-salva": o texto do Congresso está atrasado. Salvamos a página do Planalto pelo
 #     navegador, em dados/originais/.
+# vigora_desde: primeiro dia em que a norma vale, quando ela é publicada antes disso.
 # valida_ate: último dia em que a norma produz efeitos, quando ela mesma define um prazo.
 # alertas: decisões que mudam a aplicação do texto, mas que não o alteram na página oficial.
 # correcoes: erros de digitação da fonte. Guardam o texto original, o motivo e onde conferimos.
@@ -25,7 +26,7 @@ nome = "Artigos que tratam da pessoa com deficiência"
 assunto = "regras-gerais"
 url = "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
 conferida_em = 2026-12-16
-artigos = ["7", "37", "201", "203", "208", "227", "244"]
+artigos = ["7", "37", "195", "201", "203", "208", "227", "244"]
 
 [[norma]]
 tipo = "lei"
@@ -81,6 +82,25 @@ assunto = "regras-gerais"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14768.htm"
 conferida_em = 2026-12-16
 
+[[norma]]
+tipo = "lei"
+numero = "14.705"
+data = 2023-10-25
+nome = "Fibromialgia, fadiga crônica e dor regional"
+assunto = "regras-gerais"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14705.htm"
+fonte = "pagina-salva"
+
+[[norma]]
+tipo = "lei"
+numero = "15.439"
+data = 2026-06-26
+nome = "Direitos da pessoa com diabetes tipo 1"
+assunto = "regras-gerais"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15439.htm"
+fonte = "pagina-salva"
+vigora_desde = 2026-12-26
+
 
 # ----------------------------------------------------------------------
 # autismo
@@ -110,6 +130,16 @@ assunto = "autismo"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/decreto/d8368.htm"
 conferida_em = 2026-12-16
 
+[[norma]]
+tipo = "lei"
+numero = "9.265"
+data = 1996-02-12
+nome = "Gratuidade da carteira da pessoa com autismo (Ciptea)"
+assunto = "autismo"
+url = "https://www.planalto.gov.br/ccivil_03/leis/l9265.htm"
+fonte = "pagina-salva"
+artigos = ["1"]
+
 
 # ----------------------------------------------------------------------
 # beneficios
@@ -131,6 +161,11 @@ nome = "Regulamento do BPC"
 assunto = "beneficios"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm"
 fonte = "pagina-salva"
+
+[[norma.alertas]]
+artigos = ["7"]
+texto = "Em 20/04/2017, no Tema 173, o STF decidiu que o estrangeiro residente no Brasil também pode receber o BPC, se cumprir os requisitos. O texto do decreto ainda cita só brasileiros e portugueses."
+fonte = "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=173"
 
 [[norma]]
 tipo = "lei-complementar"
@@ -205,7 +240,7 @@ nome = "Alíquota zero ou reduzida de IBS e CBS"
 assunto = "impostos"
 url = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
 conferida_em = 2026-12-16
-artigos = ["131", "132", "144", "145", "149", "150", "151", "152", "153", "154", "155"]
+artigos = ["131", "132", "144", "145", "149", "150", "151", "152", "153", "154", "155", "420"]
 
 [[norma.alertas]]
 artigos = ["149", "150"]
@@ -235,6 +270,16 @@ assunto = "trabalho"
 url = "https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm"
 conferida_em = 2026-12-16
 artigos = ["5", "98"]
+
+[[norma.alertas]]
+artigos = ["5"]
+texto = "No MS 30.861, o STF aceitou arredondar a reserva para cima, desde que ela não passe de 20% das vagas do concurso."
+fonte = "https://noticias.stf.jus.br/?p=31199"
+
+[[norma.alertas]]
+artigos = ["98"]
+texto = "Em 16/12/2022, no Tema 1.097, o STF decidiu que o horário especial dos §§ 2º e 3º também vale para servidores estaduais e municipais."
+fonte = "https://noticias.stf.jus.br/postsnoticias/servidor-estadual-e-municipal-responsavel-por-pessoa-com-deficiencia-tem-direito-a-jornada-reduzida/"
 
 [[norma]]
 tipo = "decreto"
@@ -280,6 +325,15 @@ nome = "Regulamento da meia-entrada"
 assunto = "educacao-e-cultura"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/decreto/d8537.htm"
 conferida_em = 2026-12-16
+
+[[norma]]
+tipo = "decreto"
+numero = "12.686"
+data = 2025-10-20
+nome = "Política Nacional de Educação Especial Inclusiva"
+assunto = "educacao-e-cultura"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12686.htm"
+fonte = "pagina-salva"
 
 
 # ----------------------------------------------------------------------

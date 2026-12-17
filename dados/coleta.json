@@ -1,5 +1,5 @@
 {
-  "ultima_completa": "2026-12-16T21:54:00-03:00",
+  "ultima_completa": "2026-12-16T23:40:12-03:00",
   "normas": {
     "constituicao-1988": {
       "citacao": "Constituição Federal",
@@ -216,6 +216,38 @@
       "arquivo": "lei-7853-1989.html",
       "obtido_em": "2026-12-16T21:53:00-03:00",
       "sha256": "6270f1d788b16d111107b084b8e0830a6fa92e8cb36ac509c2ce9853c6ddfa55"
+    },
+    "lei-14705-2023": {
+      "citacao": "Lei nº 14.705/2023",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14705.htm",
+      "arquivo": "lei-14705-2023.html",
+      "obtido_em": "2026-12-16T23:38:51-03:00",
+      "sha256": "349de266b8c3ae635db2f422635a2891347ff62a47e4f6070385b3ab68439042"
+    },
+    "lei-15439-2026": {
+      "citacao": "Lei nº 15.439/2026",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15439.htm",
+      "arquivo": "lei-15439-2026.html",
+      "obtido_em": "2026-12-16T23:39:00-03:00",
+      "sha256": "cdaae4d2165efeba45e1281e5d26783e85b9c477be041ec645081eb93ae48cbd"
+    },
+    "lei-9265-1996": {
+      "citacao": "Lei nº 9.265/1996",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/leis/l9265.htm",
+      "arquivo": "lei-9265-1996.html",
+      "obtido_em": "2026-12-16T23:39:07-03:00",
+      "sha256": "51feaf57b2305dfaaba918dd5924763f465fb9ac61daffb0a9abde5b8053cae1"
+    },
+    "decreto-12686-2025": {
+      "citacao": "Decreto nº 12.686/2025",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12686.htm",
+      "arquivo": "decreto-12686-2025.html",
+      "obtido_em": "2026-12-16T23:39:12-03:00",
+      "sha256": "15c9c6c1dc30b501541649f416d548922d092497740c4a9caf484d027f854d42"
     }
   }
 }

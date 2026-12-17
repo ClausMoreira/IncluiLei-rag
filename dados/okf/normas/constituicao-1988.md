@@ -16,12 +16,13 @@ sources:
   x-incluilei-sha256: ce2590dc9c26c02896c5273903a14d808948f69d0cd4fca50b6a34725102232b
 generated:
   by: incluilei-conversor/0.1.0
-  at: '2026-12-16T22:16:44-03:00'
+  at: '2026-12-16T23:40:19-03:00'
 x-incluilei-citacao: Constituição Federal
 x-incluilei-urn: urn:lex:br:federal:constituicao:1988-10-05;1988
 x-incluilei-artigos:
 - '7'
 - '37'
+- '195'
 - '201'
 - '203'
 - '208'
@@ -31,7 +32,7 @@ x-incluilei-artigos:
 
 # Constituição Federal: Artigos que tratam da pessoa com deficiência
 
-Nesta base estão só os arts. 7, 37, 201, 203, 208, 227, 244.
+Nesta base estão só os arts. 7, 37, 195, 201, 203, 208, 227, 244.
 
 ## TÍTULO II Dos Direitos e Garantias Fundamentais > CAPÍTULO II Dos Direitos Sociais
 
@@ -232,6 +233,78 @@ III – a remuneração do pessoal.
 § 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios poderão instituir, na forma da lei, centros de serviços compartilhados para a gestão unificada de atividades administrativas e de apoio operacional, admitida a cooperação interfederativa e entre Poderes, com vistas à obtenção de economia de escala e eficiência do gasto público.
 
 > **Decisão registrada pelo Congresso.** STF, ADI 6.391, 11/02/2022: Foi reconhecida a constitucionalidade do inc. XI do caput e do § 12, ambos do art. 37 da Constituição Federal, com a redação dada, respectivamente, pelas EMCs 41/2003 e 47/2005.
+
+## TÍTULO VIII Da Ordem Social > CAPÍTULO II Da Seguridade Social > Seção I Disposições Gerais
+
+### Art. 195
+
+A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:
+
+I – do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre:
+
+a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício;
+
+b) a receita ou o faturamento;
+
+c) o lucro;
+
+II – do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social;
+
+III – sobre a receita de concursos de prognósticos;
+
+IV – do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar;
+
+V – sobre bens e serviços, nos termos de lei complementar.
+
+§ 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
+
+§ 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+
+§ 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o poder público nem dele receber benefícios ou incentivos fiscais ou creditícios.
+
+§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+
+§ 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+
+§ 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, b.
+
+§ 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei.
+
+§ 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput.
+
+§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos.
+
+§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput.
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do caput, serão não-cumulativas.
+
+§ 13. (Revogado)
+
+§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições.
+
+§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária.
+
+§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.
+
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239.
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda.
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º.
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei.
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira.
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei.
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência.
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias.
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo.
 
 ## TÍTULO VIII Da Ordem Social > CAPÍTULO II Da Seguridade Social > Seção III Da Previdência Social
 
