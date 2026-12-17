@@ -2,7 +2,7 @@
 
 Assistente que explica direitos da pessoa com deficiência e da pessoa com autismo em linguagem simples, citando a lei, o artigo e a data da última conferência.
 
-> **Em construção.** Hoje o repositório tem a base do projeto. O assistente ainda não responde perguntas.
+> **Em construção.** O assistente ainda não responde perguntas. Veja o [andamento](#andamento).
 
 ## O problema
 
@@ -12,7 +12,7 @@ O IncluiLei usa RAG (geração aumentada por recuperação): primeiro busca os t
 
 ## Como vai funcionar
 
-1. Coletamos as normas nos portais oficiais.
+1. Coletamos as normas no portal do Congresso Nacional e no Planalto.
 2. Organizamos cada uma em OKF (Open Knowledge Format), com fonte, situação e data de conferência.
 3. Indexamos os trechos por significado e por palavras.
 4. Buscamos, reordenamos e entregamos os melhores trechos ao modelo de linguagem.
@@ -21,8 +21,9 @@ O IncluiLei usa RAG (geração aumentada por recuperação): primeiro busca os t
 ## Andamento
 
 - [x] Base do projeto
-- [ ] Diagnóstico do computador
-- [ ] Lista e coleta das normas
+- [x] Diagnóstico do computador
+- [x] Lista das normas
+- [ ] Coleta das normas
 - [ ] Base em OKF
 - [ ] Busca e perguntas de teste
 - [ ] Respostas com citação
@@ -45,6 +46,27 @@ ollama pull qwen3.5:4b
 uv run python -m incluilei.diagnostico
 ```
 
+Para conferir se as fontes oficiais das normas continuam disponíveis:
+
+```bash
+uv run python -m incluilei.normas
+```
+
+Cinco decretos precisam ser salvos pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md).
+
+## Resultados até aqui
+
+Todo o projeto roda em um notebook comum, com Windows 11, 16 GB de memória e sem placa de vídeo dedicada. Medimos quanto o modelo local (Qwen3.5 4B) levaria para responder uma pergunta típica do RAG:
+
+| | Processador | Placa de vídeo integrada |
+| --- | --- | --- |
+| Leitura do contexto | 21,6 tokens/s | 132,3 tokens/s |
+| Escrita da resposta | 6,0 tokens/s | 10,5 tokens/s |
+| **Tempo estimado por resposta** | **158,4 s** | **42,8 s** |
+| Memória livre durante o uso | 3,5 GB | 1,0 GB |
+
+A leitura do contexto tomava 73% do tempo. O Ollama deixa a placa integrada desligada por padrão, e ativá-la com `OLLAMA_IGPU_ENABLE=1` deixou a resposta 3,7 vezes mais rápida. O custo foi ter menos memória livre. Os relatórios completos são o do [processador](docs/diagnostico-cpu.md) e o da [placa integrada](docs/diagnostico-gpu.md).
+
 ## Estrutura
 
 | Pasta | Conteúdo |
@@ -52,7 +74,7 @@ uv run python -m incluilei.diagnostico
 | `src/incluilei/` | Código do assistente |
 | `tests/` | Testes automáticos |
 | `dados/` | Normas e base de conhecimento |
-| `docs/` | Registro das decisões do projeto |
+| `docs/` | [Decisões](docs/decisoes.md), [aprendizados](docs/aprendizados.md) e medições |
 
 ## Limites
 

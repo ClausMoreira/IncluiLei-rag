@@ -12,3 +12,11 @@ Registramos aqui o que decidimos, por quê e o que faria a decisão mudar.
 | 16/12/2026 | Escrever o núcleo em Python, sem framework de RAG | São poucas etapas, e queremos entender e medir cada uma | O notebook em LangChain, nossa linha de base, ter resultado melhor |
 | 16/12/2026 | Apresentar em uma página web acessível, com FastAPI | Controle sobre a acessibilidade e acesso por link, sem instalar nada | Os testes com leitor de tela mostrarem barreiras que não conseguimos corrigir |
 | 16/12/2026 | Instalar o projeto com uv | Trava a versão de todas as bibliotecas e instala a versão certa do Python | Alguma biblioteca do projeto não funcionar com ele |
+| 16/12/2026 | Manter o Qwen3.5 4B e rodar na placa de vídeo integrada | O tempo estimado por resposta caiu de 158,4 s para 42,8 s | A qualidade das respostas piorar na placa integrada |
+| 16/12/2026 | Usar versões compactas dos modelos de busca e de reordenação | Sobrou 1,0 GB de memória livre na medição, só com o aplicativo Claude e o terminal abertos | As versões compactas errarem mais nas nossas 60 perguntas |
+| 16/12/2026 | Carregar um modelo por vez, se a memória não bastar | Primeiro a busca, depois a resposta, para reduzir o pico de uso | A troca de modelos deixar a resposta lenta demais |
+| 16/12/2026 | Começar com 27 normas, usando recortes das mais longas | Cobrem os oito assuntos do escopo sem encher a base de artigos que não tratam do tema | Perguntas de teste ficarem sem resposta por falta de alguma norma |
+| 16/12/2026 | Registrar prazos de validade e decisões do STF na própria lista | O texto da página oficial não basta para saber o que vale hoje | Encontrarmos uma fonte oficial que informe isso de forma automática |
+| 16/12/2026 | Buscar o texto no portal do Congresso, e não no Planalto | O Planalto encerra a conexão de programas; o Congresso oferece os dados para esse uso e traz o histórico de cada artigo em parte das normas | O portal sair do ar ou mudar de formato |
+| 16/12/2026 | Salvar cinco decretos pelo navegador | O Congresso só tem a versão original deles, e todos já foram alterados | O Congresso publicar os decretos compilados |
+| 16/12/2026 | Recusar texto original sem confirmação de que a norma nunca mudou | Evita responder com uma regra antiga sem perceber | O portal passar a informar se a norma foi alterada |

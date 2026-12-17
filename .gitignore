@@ -14,6 +14,7 @@ build/
 
 # Arquivos gerados pelo projeto, que podem ser refeitos
 dados/indice/
+dados/originais/
 modelos/
 
 # Editor e sistema operacional
