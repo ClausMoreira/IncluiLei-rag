@@ -24,7 +24,8 @@ O IncluiLei usa RAG (geração aumentada por recuperação): primeiro busca os t
 - [x] Diagnóstico do computador
 - [x] Lista das normas
 - [x] Coleta das normas
-- [ ] Base em OKF
+- [x] Normas em OKF
+- [ ] Fichas por assunto em OKF
 - [ ] Busca e perguntas de teste
 - [ ] Respostas com citação
 - [ ] Avaliação
@@ -53,6 +54,14 @@ uv run python -m incluilei.coletor
 ```
 
 Sete normas precisam ser salvas pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md). Rodar de novo mostra o que mudou desde a última coleta.
+
+Para transformar os textos na base em OKF:
+
+```bash
+uv run python -m incluilei.conversor
+```
+
+O resultado fica em [dados/okf/](dados/okf/index.md), com um arquivo por norma.
 
 ## Resultados até aqui
 

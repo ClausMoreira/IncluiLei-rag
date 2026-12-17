@@ -101,3 +101,35 @@ Registramos aqui o que deu errado, o que nos surpreendeu e o que mudamos por cau
 - **O que aconteceu:** ao tirar as marcações da página, dois parágrafos podem grudar, como em `1991Art. 93`. Nossa busca por "Art. 93" não encontrava esse caso, e os testes mostraram isso antes da primeira coleta real.
 - **O que mudamos:** ajustamos a busca e deixamos o caso nos testes.
 - **O que levamos:** separar bem os parágrafos vai ser essencial na próxima fase, quando dividirmos as normas em trechos.
+
+## Passo 5: normas em OKF
+
+### Para saber se algo se perdeu, contamos as palavras
+
+- **O que aconteceu:** ler o resultado não garante que nada sumiu. São mais de 600 mil caracteres.
+- **O que mudamos:** comparamos, palavra por palavra, a página oficial com a nossa base, usando outro leitor de HTML. Nas 19 normas que entram inteiras, nenhuma palavra em vigor se perdeu. As que sobraram são os números dos itens revogados, que mantivemos de propósito.
+- **O que levamos:** a conferência precisa usar um caminho diferente do que gerou o resultado. Se os dois usam o mesmo código, erram juntos.
+
+### Uma lei pode trazer artigos de outra
+
+- **O que aconteceu:** a Lei Brasileira de Inclusão altera o Código Civil e reproduz o art. 1.783-A entre aspas. Um leitor ingênuo criaria um "art. 1.783-A da LBI", que não existe.
+- **O que mudamos:** o texto entre aspas fica dentro do artigo que o cita.
+- **O que levamos:** em um RAG, a citação errada é pior do que a falta de citação, porque parece confiável.
+
+### O número do artigo não basta para identificá-lo
+
+- **O que aconteceu:** o decreto que promulga a Convenção da ONU tem três artigos 1: o do decreto, o da Convenção e o do Protocolo.
+- **O que mudamos:** cada artigo guarda a posição dele na norma.
+- **O que levamos:** a citação da resposta vai precisar dizer de que parte veio.
+
+### Tabela sem estrutura vira uma lista de números
+
+- **O que aconteceu:** as regras de conversão do tempo de contribuição (arts. 70-E e 70-F do Decreto 3.048/1999) estão em tabelas com células mescladas. Como texto corrido, "1,20" não diria nada.
+- **O que mudamos:** convertemos para tabelas em Markdown e repetimos o título das células mescladas em cada coluna.
+- **O que levamos:** vale procurar tabelas antes de confiar em um extrator de texto.
+
+### A fonte oficial também tem erro de digitação
+
+- **O que aconteceu:** ao procurar itens repetidos, vimos que a compilação do Congresso traz dois incisos II no art. 3º-A da Lei 12.764/2012. O segundo é o III, como está na lei publicada.
+- **O que mudamos:** criamos um registro de correções, com o texto original, o motivo e a fonte. Se o Congresso arrumar o erro, o programa avisa que a correção não serve mais.
+- **O que levamos:** corrigir às claras protege mais do que corrigir em silêncio.

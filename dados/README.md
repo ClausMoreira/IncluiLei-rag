@@ -38,6 +38,30 @@ Conferimos as páginas em 16/12/2026 e encontramos três situações em que copi
 2. **Decisão do STF que não muda o texto.** Na Lei Complementar 214/2025, a página ainda traz a exigência de grau que o STF afastou, só com a indicação "Vide ADI". O mesmo acontece com as provas físicas em concursos, no Decreto 9.508/2018.
 3. **Prazo de validade.** A isenção de IPI da Lei 8.989/1995 produz efeitos até 31/12/2026.
 
+## A base em OKF
+
+A pasta `okf/` guarda as normas em Markdown, no formato aberto [OKF](https://github.com/open-knowledge-format/open-knowledge-format) 0.3. Cada arquivo tem um cabeçalho com a fonte, a situação e a data em que precisa ser conferido de novo. O texto é o oficial, sem resumo.
+
+O conversor faz o seguinte:
+
+- **Tira o que está riscado.** De um artigo revogado, fica só o número e a nota, como "Art. 37. (Revogado pelo Decreto nº 9.508, de 2018)".
+- **Separa por artigo.** Artigos de outras leis, que aparecem entre aspas, ficam dentro do artigo que os cita.
+- **Mantém as tabelas.** Cada número continua ligado à sua linha e à sua coluna.
+- **Mostra as decisões do STF** logo abaixo do artigo afetado.
+- **Recusa norma incompleta.** Se faltar um número na sequência de artigos, a conversão falha.
+
+Pequenos ajustes de escrita, como trocar "1o" por "1º" ou uma linha pontilhada por "(...)", não mudam palavras. Erros de digitação da fonte só são corrigidos quando estão registrados em `normas.toml`, com motivo e fonte, e a correção aparece no cabeçalho do arquivo.
+
+### Revisão
+
+Toda norma começa como `draft`. Depois de comparar o arquivo inteiro com a página oficial, registramos a revisão:
+
+```bash
+uv run python -m incluilei.conversor --revisei lei-8899-1994
+```
+
+A norma passa a `stable`. Se o texto mudar em uma coleta futura, ela volta a `draft`, porque ninguém revisou o texto novo.
+
 ## O que não vai para o GitHub
 
 O índice de busca (`dados/indice/`) e os textos baixados ou salvos (`dados/originais/`) ficam de fora, porque podem ser refeitos.

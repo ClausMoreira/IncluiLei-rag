@@ -18,10 +18,11 @@ from datetime import date, datetime
 from pathlib import Path
 
 import httpx
-from bs4 import BeautifulSoup
 from pydantic import BaseModel
 
 from incluilei.config import PASTA_DADOS
+from incluilei.estrutura import como_lista, numero_do_artigo
+from incluilei.leitura import decodificar, ler_paragrafos
 from incluilei.normas import Norma, avisos, carregar_normas
 
 PASTA_ORIGINAIS = PASTA_DADOS / "originais"
@@ -67,23 +68,6 @@ class Coleta(BaseModel):
 # ---------- Leitura e conferência ----------
 
 
-def decodificar(conteudo: bytes) -> str:
-    """O Planalto não informa a codificação, e muitas páginas antigas usam a do Windows."""
-    try:
-        return conteudo.decode("utf-8")
-    except UnicodeDecodeError:
-        return conteudo.decode("windows-1252", errors="replace")
-
-
-def texto_visivel(html: str) -> str:
-    sopa = BeautifulSoup(html, "html.parser")
-    for oculto in sopa(["title", "style", "script"]):
-        oculto.decompose()
-    texto = " ".join(sopa.get_text().split())
-    # Alguns textos do Congresso começam com um código interno, como ###LEI-008899-290694@@@.
-    return re.sub(r"###.*?@@@", "", texto)
-
-
 def titulo_da_pagina(texto: str) -> str:
     """Devolve a primeira norma citada, que é o título da página, como 'DECRETO 3.298'."""
     # A norma vem em maiúsculas. O início da expressão evita achar "LEI" dentro de "BRASILEIRA".
@@ -95,13 +79,12 @@ def titulo_da_pagina(texto: str) -> str:
 
 def conferir_pagina(norma: Norma, html: str) -> None:
     """Confirma que a página é da norma certa e tem todos os artigos que vamos usar."""
-    texto = texto_visivel(html)
-    encontrado = titulo_da_pagina(texto)
+    paragrafos = ler_paragrafos(html)
+    encontrado = titulo_da_pagina(" ".join(paragrafos))
     if encontrado != norma.titulo:
         raise ErroDeColeta(f"esperávamos {norma.titulo}, mas veio {encontrado or 'outra página'}")
-    # Os parágrafos podem vir grudados, como em "1991Art. 93". Por isso só barramos letras antes.
-    inicio, fim = r"(?<![A-Za-zÀ-ú])Art\.\s*", r"(?:\s?[º°o])?(?![\w-])"
-    exigir_artigos(norma, lambda artigo: re.search(inicio + artigo + fim, texto))
+    artigos = {artigo[0] for p in paragrafos if (artigo := numero_do_artigo(p))}
+    exigir_artigos(norma, artigos.__contains__)
 
 
 def exigir_artigos(norma: Norma, existe: Callable[[str], object]) -> None:
@@ -129,13 +112,6 @@ def baixar(
                 raise ErroDeColeta(f"sem conexão ({type(erro).__name__}: {erro})") from erro
             time.sleep(espera)
     raise AssertionError("o laço sempre devolve uma resposta ou um erro")
-
-
-def como_lista(valor) -> list:
-    """O portal manda um item sozinho quando só existe um, e uma lista quando há vários."""
-    if valor is None:
-        return []
-    return valor if isinstance(valor, list) else [valor]
 
 
 def artigos_da_arvore(no: dict) -> set[str]:
@@ -206,7 +182,7 @@ def organizar_paginas(normas: list[Norma], pasta: Path) -> list[str]:
     for arquivo in sorted(pasta.glob("*.htm*")):
         if arquivo.stem in nomes_do_projeto and arquivo.suffix == ".html":
             continue
-        titulo = titulo_da_pagina(texto_visivel(decodificar(arquivo.read_bytes())))
+        titulo = titulo_da_pagina(" ".join(ler_paragrafos(decodificar(arquivo.read_bytes()))))
         destino = pasta / f"{esperadas.get(titulo)}.html"
         if titulo in esperadas and not destino.exists():
             arquivo.rename(destino)

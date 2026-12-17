@@ -6,10 +6,11 @@ readme = "README.md"
 authors = [{ name = "Claus Moreira" }]
 requires-python = ">=3.12,<3.14"
 dependencies = [
-    "beautifulsoup4",
     "httpx",
     "psutil",
     "pydantic-settings",
+    "pyyaml>=6.0.5",
+    "selectolax>=1.0.2",
 ]
 
 [dependency-groups]

@@ -12,6 +12,7 @@
 #     navegador, em dados/originais/.
 # valida_ate: último dia em que a norma produz efeitos, quando ela mesma define um prazo.
 # alertas: decisões que mudam a aplicação do texto, mas que não o alteram na página oficial.
+# correcoes: erros de digitação da fonte. Guardam o texto original, o motivo e onde conferimos.
 
 # ----------------------------------------------------------------------
 # regras-gerais
@@ -92,6 +93,13 @@ nome = "Lei Berenice Piana (direitos da pessoa com autismo)"
 assunto = "autismo"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12764.htm"
 conferida_em = 2026-12-16
+
+[[norma.correcoes]]
+artigo = "3-A"
+de = "II - nome completo, documento de identificação"
+para = "III - nome completo, documento de identificação"
+motivo = "O Congresso repete o número II. Na lei publicada, este é o inciso III."
+fonte = "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13977.htm"
 
 [[norma]]
 tipo = "decreto"

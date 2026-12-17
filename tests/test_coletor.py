@@ -14,13 +14,12 @@ from incluilei.coletor import (
     coletar,
     coletar_do_congresso,
     conferir_pagina,
-    decodificar,
     ler_pagina_salva,
     organizar_paginas,
     salvar_coleta,
-    texto_visivel,
     titulo_da_pagina,
 )
+from incluilei.leitura import ler_paragrafos
 from incluilei.normas import Norma
 
 PLANALTO = "https://www.planalto.gov.br/ccivil_03/"
@@ -93,23 +92,18 @@ def arvore(*artigos: str) -> dict:
     ],
 )
 def test_le_o_titulo_da_pagina(html, esperado):
-    assert titulo_da_pagina(texto_visivel(html)) == esperado
-
-
-def test_le_paginas_antigas_com_acentos():
-    assert decodificar("isenção".encode("windows-1252")) == "isenção"
-    assert decodificar("isenção".encode()) == "isenção"
+    assert titulo_da_pagina(" ".join(ler_paragrafos(html))) == esperado
 
 
 @pytest.mark.parametrize("artigo", ["Art. 931.", "Art. 93-A.", "conforme o art. 93"])
 def test_artigo_parecido_nao_conta(artigo):
     with pytest.raises(ErroDeColeta, match="93"):
-        conferir_pagina(COTAS, f"LEI Nº 8.213, DE 1991. {artigo} Texto")
+        conferir_pagina(COTAS, f"<p>LEI Nº 8.213, DE 1991.</p><p>{artigo} Texto</p>")
 
 
 def test_aceita_artigo_com_ordinal():
     norma = COTAS.model_copy(update={"artigos": ["5"]})
-    conferir_pagina(norma, "LEI Nº 8.213, DE 1991. Art. 5º Texto")
+    conferir_pagina(norma, "<p>LEI Nº 8.213, DE 1991.</p><p>Art. 5º Texto</p>")
 
 
 # ---------- Portal do Congresso ----------

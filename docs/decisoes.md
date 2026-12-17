@@ -23,3 +23,7 @@ Registramos aqui o que decidimos, por quê e o que faria a decisão mudar.
 | 16/12/2026 | Comparar todo texto do Congresso com o Planalto antes de usar | O portal não avisa quando uma compilação está atrasada, e duas leis estavam | O portal passar a informar até que data o texto está atualizado |
 | 16/12/2026 | Salvar sete normas pelo navegador, e não mais cinco | A Lei 7.853/1989 e a Lei Brasileira de Inclusão estavam atrasadas no Congresso | O Congresso atualizar esses textos |
 | 16/12/2026 | Guardar no GitHub só o registro da coleta, com a impressão digital de cada texto | Mostra de onde veio cada norma e revela mudanças sem encher o repositório de páginas brutas | Precisarmos comparar versões antigas palavra por palavra |
+| 16/12/2026 | Trocar o BeautifulSoup pelo selectolax | Lê o HTML com as mesmas regras dos navegadores, o que importa para saber onde o riscado termina, e leva 0,1 s na maior página | A biblioteca deixar de ser mantida |
+| 16/12/2026 | Manter os artigos revogados na base, só com a nota de revogação | Permite responder que uma regra foi revogada e por qual norma, em vez de dizer que não achamos | Esses trechos atrapalharem a busca |
+| 16/12/2026 | Corrigir erros de digitação da fonte só com registro público | O texto da base precisa ser fiel, e quem lê deve poder ver o que mudamos | A fonte corrigir o erro |
+| 16/12/2026 | Começar toda norma como `draft` e só marcar `stable` depois de uma revisão humana | O OKF separa quem gerou de quem conferiu, e o programa não pode aprovar o próprio trabalho | Nada, é um princípio do projeto |

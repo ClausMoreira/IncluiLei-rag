@@ -37,6 +37,18 @@ class Alerta(BaseModel):
     fonte: HttpUrl
 
 
+class Correcao(BaseModel):
+    """Erro de digitação da fonte, corrigido às claras: o que mudamos, por quê e com base em quê."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    artigo: str
+    de: str
+    para: str
+    motivo: str
+    fonte: HttpUrl
+
+
 class Norma(BaseModel):
     """Uma norma da lista. Campo desconhecido dá erro, para um erro de digitação não passar."""
 
@@ -53,6 +65,7 @@ class Norma(BaseModel):
     artigos: list[str] = []
     valida_ate: date | None = None
     alertas: list[Alerta] = []
+    correcoes: list[Correcao] = []
 
     @field_validator("url")
     @classmethod
