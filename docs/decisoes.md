@@ -20,3 +20,6 @@ Registramos aqui o que decidimos, por quê e o que faria a decisão mudar.
 | 16/12/2026 | Buscar o texto no portal do Congresso, e não no Planalto | O Planalto encerra a conexão de programas; o Congresso oferece os dados para esse uso e traz o histórico de cada artigo em parte das normas | O portal sair do ar ou mudar de formato |
 | 16/12/2026 | Salvar cinco decretos pelo navegador | O Congresso só tem a versão original deles, e todos já foram alterados | O Congresso publicar os decretos compilados |
 | 16/12/2026 | Recusar texto original sem confirmação de que a norma nunca mudou | Evita responder com uma regra antiga sem perceber | O portal passar a informar se a norma foi alterada |
+| 16/12/2026 | Comparar todo texto do Congresso com o Planalto antes de usar | O portal não avisa quando uma compilação está atrasada, e duas leis estavam | O portal passar a informar até que data o texto está atualizado |
+| 16/12/2026 | Salvar sete normas pelo navegador, e não mais cinco | A Lei 7.853/1989 e a Lei Brasileira de Inclusão estavam atrasadas no Congresso | O Congresso atualizar esses textos |
+| 16/12/2026 | Guardar no GitHub só o registro da coleta, com a impressão digital de cada texto | Mostra de onde veio cada norma e revela mudanças sem encher o repositório de páginas brutas | Precisarmos comparar versões antigas palavra por palavra |

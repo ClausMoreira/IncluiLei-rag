@@ -23,7 +23,7 @@ O IncluiLei usa RAG (geração aumentada por recuperação): primeiro busca os t
 - [x] Base do projeto
 - [x] Diagnóstico do computador
 - [x] Lista das normas
-- [ ] Coleta das normas
+- [x] Coleta das normas
 - [ ] Base em OKF
 - [ ] Busca e perguntas de teste
 - [ ] Respostas com citação
@@ -46,13 +46,13 @@ ollama pull qwen3.5:4b
 uv run python -m incluilei.diagnostico
 ```
 
-Para conferir se as fontes oficiais das normas continuam disponíveis:
+Para baixar o texto oficial das normas:
 
 ```bash
-uv run python -m incluilei.normas
+uv run python -m incluilei.coletor
 ```
 
-Cinco decretos precisam ser salvos pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md).
+Sete normas precisam ser salvas pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md). Rodar de novo mostra o que mudou desde a última coleta.
 
 ## Resultados até aqui
 

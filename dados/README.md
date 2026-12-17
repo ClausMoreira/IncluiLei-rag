@@ -12,19 +12,23 @@ O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, c
 | Fonte | Normas | Como chega |
 | --- | --- | --- |
 | [Portal de normas do Congresso](https://normas.leg.br), por artigo | 4 | Automático, com o histórico de cada artigo |
-| Portal de normas do Congresso, texto compilado | 12 | Automático, já sem o texto revogado |
-| Portal de normas do Congresso, texto original | 6 | Automático. Conferimos em 16/12/2026 que elas nunca foram alteradas |
-| Página do Planalto | 5 | Salva pelo navegador |
+| Portal de normas do Congresso, texto compilado | 10 | Automático, já sem o texto revogado |
+| Portal de normas do Congresso, texto original | 6 | Automático. São normas que nunca foram alteradas |
+| Página do Planalto | 7 | Salva pelo navegador |
 
-Os cinco decretos da última linha já foram alterados, e o Congresso só tem a versão original deles. O Planalto tem o texto atual, mas não aceita acesso por programas.
+Preferimos o portal do Congresso, que oferece os dados para programas. Só que ele não avisa quando um texto está atrasado. Por isso comparamos cada norma com a página do Planalto e anotamos a data em `conferida_em`. Sete estavam atrasadas: cinco decretos, a Lei 7.853/1989 e a Lei Brasileira de Inclusão. Essas vêm do Planalto, que tem o texto atual, mas não aceita acesso por programas.
 
-### Como salvar os cinco decretos
+### Como salvar as sete páginas
 
-1. Rode `uv run python -m incluilei.normas`. No fim, ele mostra os links e os nomes dos arquivos.
+1. Rode `uv run python -m incluilei.coletor`. No fim, ele mostra os links que faltam.
 2. Abra cada link no navegador e aperte `Ctrl+S`.
 3. Em "Tipo", escolha **Página da Web, somente HTML**.
-4. Salve em `dados/originais/` com o nome indicado.
-5. Rode o comando de novo. Ele confere se cada arquivo é mesmo do decreto certo.
+4. Salve em `dados/originais/`, com o nome que o navegador sugerir.
+5. Rode o comando de novo. Ele reconhece cada página pelo título e arruma o nome.
+
+## Registro da coleta
+
+O arquivo `coleta.json` guarda, para cada norma, a origem, o endereço, a data em que obtivemos o texto e uma impressão digital (`sha256`). A cada coleta, o programa compara as impressões e diz se o texto é novo, igual ou se mudou.
 
 ## O que pode enganar
 

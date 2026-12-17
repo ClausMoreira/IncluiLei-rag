@@ -1,0 +1,221 @@
+{
+  "ultima_completa": "2026-12-16T21:54:00-03:00",
+  "normas": {
+    "constituicao-1988": {
+      "citacao": "Constituição Federal",
+      "origem": "Congresso, por artigo",
+      "endereco": "https://normas.leg.br/api/public/normas?urn=urn%3Alex%3Abr%3Afederal%3Aconstituicao%3A1988-10-05%3B1988&tipo_documento=maior-detalhe",
+      "arquivo": "constituicao-1988.json",
+      "obtido_em": "2026-12-16T21:50:24-03:00",
+      "sha256": "ce2590dc9c26c02896c5273903a14d808948f69d0cd4fca50b6a34725102232b"
+    },
+    "decreto-6949-2009": {
+      "citacao": "Decreto nº 6.949/2009",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/755addb0-5ba7-437d-8994-20fc3cd347df/texto",
+      "arquivo": "decreto-6949-2009.html",
+      "obtido_em": "2026-12-16T21:50:25-03:00",
+      "sha256": "61658bed9d881a0015bd57c475bde9acca50a96894cbb9558ef71db789679105"
+    },
+    "decreto-3298-1999": {
+      "citacao": "Decreto nº 3.298/1999",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/decreto/d3298.htm",
+      "arquivo": "decreto-3298-1999.html",
+      "obtido_em": "2026-12-16T21:32:40-03:00",
+      "sha256": "d6c8a799612c6144f626aa8efd45ab3e1e0c0f84636825e1a8236de8e12a7c0d"
+    },
+    "lei-14126-2021": {
+      "citacao": "Lei nº 14.126/2021",
+      "origem": "Congresso, por artigo",
+      "endereco": "https://normas.leg.br/api/public/normas?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2021-03-22%3B14126&tipo_documento=maior-detalhe",
+      "arquivo": "lei-14126-2021.json",
+      "obtido_em": "2026-12-16T21:50:26-03:00",
+      "sha256": "bf4ef3a27868d6ffa67f703b72e26880b3e3cc42a2472652ef5080fc462d4a0a"
+    },
+    "lei-14768-2023": {
+      "citacao": "Lei nº 14.768/2023",
+      "origem": "Congresso, por artigo",
+      "endereco": "https://normas.leg.br/api/public/normas?urn=urn%3Alex%3Abr%3Afederal%3Alei%3A2023-12-22%3B14768&tipo_documento=maior-detalhe",
+      "arquivo": "lei-14768-2023.json",
+      "obtido_em": "2026-12-16T21:50:27-03:00",
+      "sha256": "d3e1c3398df3b45c8dbb3d839c8f176b257d0c4e10006880023202f6bdaf7f5a"
+    },
+    "lei-12764-2012": {
+      "citacao": "Lei nº 12.764/2012",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/f0878102-695e-46a4-9c05-9c9c56b4e1d3/texto",
+      "arquivo": "lei-12764-2012.html",
+      "obtido_em": "2026-12-16T21:50:28-03:00",
+      "sha256": "497d85c9e1632ab511a7b8422202a4abfce80cd911eb9692523bcbb1a2cae1b7"
+    },
+    "decreto-8368-2014": {
+      "citacao": "Decreto nº 8.368/2014",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/5b48d0d8-2a9a-470e-9909-4a268d8d9175/texto",
+      "arquivo": "decreto-8368-2014.html",
+      "obtido_em": "2026-12-16T21:50:29-03:00",
+      "sha256": "c122405a066466f5d7c886814b566a2328d213a7a76be875b058d6092244267e"
+    },
+    "lei-8742-1993": {
+      "citacao": "Lei nº 8.742/1993",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/a85de049-8851-41ba-b924-698c9bdb7f87/texto",
+      "arquivo": "lei-8742-1993.html",
+      "obtido_em": "2026-12-16T21:50:30-03:00",
+      "sha256": "107311b2df420555b3d1ab07533ce339d02ab910dfc1e13a1f71139b87f326e4"
+    },
+    "decreto-6214-2007": {
+      "citacao": "Decreto nº 6.214/2007",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm",
+      "arquivo": "decreto-6214-2007.html",
+      "obtido_em": "2026-12-16T21:33:14-03:00",
+      "sha256": "11f532a62d923aabc64220f2229a6242eac7b1f423438c7be298061b3bb37c24"
+    },
+    "lei-complementar-142-2013": {
+      "citacao": "Lei Complementar nº 142/2013",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/8fd74501-8b39-47cd-b2bc-48bd3d370a5c/texto",
+      "arquivo": "lei-complementar-142-2013.html",
+      "obtido_em": "2026-12-16T21:50:31-03:00",
+      "sha256": "b56b412f02539f75080d7b6e1bae4dfc40c6b41b5fc2e56db17d716f1b178b3a"
+    },
+    "decreto-3048-1999": {
+      "citacao": "Decreto nº 3.048/1999",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/decreto/d3048compilado.htm",
+      "arquivo": "decreto-3048-1999.html",
+      "obtido_em": "2026-12-16T21:33:48-03:00",
+      "sha256": "fbc7cd3d1f5728389400d69ffbcd22de24c84f8d0e39efd16ade4c5dc043bb1d"
+    },
+    "lei-8899-1994": {
+      "citacao": "Lei nº 8.899/1994",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/2426b684-257d-43c7-b418-c76e74803aea/texto",
+      "arquivo": "lei-8899-1994.html",
+      "obtido_em": "2026-12-16T21:50:34-03:00",
+      "sha256": "276136e23550f933b145bd5a2c74ad0b36208ca19ac6a344f8dd86d50e6bc608"
+    },
+    "decreto-3691-2000": {
+      "citacao": "Decreto nº 3.691/2000",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/d58980a2-ed46-408e-a2ae-cd9dae8af89e/texto",
+      "arquivo": "decreto-3691-2000.html",
+      "obtido_em": "2026-12-16T21:50:35-03:00",
+      "sha256": "447a1cb13849c0654be9b623edfe262c3d6dd449d417d8ceabed3b8cb37f80ca"
+    },
+    "lei-8989-1995": {
+      "citacao": "Lei nº 8.989/1995",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/37354eb9-9c80-41bb-887a-f3135e71b62f/texto",
+      "arquivo": "lei-8989-1995.html",
+      "obtido_em": "2026-12-16T21:50:38-03:00",
+      "sha256": "b78f3cb228d12b7f5cfdb6711ca22824f1c215699161fd141b22f058c2695d1b"
+    },
+    "lei-8383-1991": {
+      "citacao": "Lei nº 8.383/1991",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/e1301bc4-bc7a-4cf7-aa50-d0b7f33eab4f/texto",
+      "arquivo": "lei-8383-1991.html",
+      "obtido_em": "2026-12-16T21:50:39-03:00",
+      "sha256": "63580b3f572bc094045da51339c1fe6c44c0b30975535f101c3965216b40ca41"
+    },
+    "lei-complementar-214-2025": {
+      "citacao": "Lei Complementar nº 214/2025",
+      "origem": "Congresso, por artigo",
+      "endereco": "https://normas.leg.br/api/public/normas?urn=urn%3Alex%3Abr%3Afederal%3Alei.complementar%3A2025-01-16%3B214&tipo_documento=maior-detalhe",
+      "arquivo": "lei-complementar-214-2025.json",
+      "obtido_em": "2026-12-16T21:50:43-03:00",
+      "sha256": "9dbc3e70472ea22b750570aa63f6fe4742f7d66a3b1da8b7f166debe70a757e2"
+    },
+    "lei-8213-1991": {
+      "citacao": "Lei nº 8.213/1991",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/136c5dc1-cc37-449e-ad41-3ba4b3675031/texto",
+      "arquivo": "lei-8213-1991.html",
+      "obtido_em": "2026-12-16T21:50:46-03:00",
+      "sha256": "3293e26933c5130394f89f8204a0b67f734cda98271aea687743b65cd5b83ff2"
+    },
+    "lei-8112-1990": {
+      "citacao": "Lei nº 8.112/1990",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/228b2aee-5078-4b66-952f-2dd5fc41909b/texto",
+      "arquivo": "lei-8112-1990.html",
+      "obtido_em": "2026-12-16T21:50:48-03:00",
+      "sha256": "8c6b92fa872429953759dfc84c8112bb4d03d1b5a8c4b9f5e099f1b9aa1d383e"
+    },
+    "decreto-9508-2018": {
+      "citacao": "Decreto nº 9.508/2018",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9508.htm",
+      "arquivo": "decreto-9508-2018.html",
+      "obtido_em": "2026-12-16T21:34:03-03:00",
+      "sha256": "fd4b6a922fe3636e7647927175fd7c2456fb8b78b13ff5699519eff24113bae9"
+    },
+    "lei-12711-2012": {
+      "citacao": "Lei nº 12.711/2012",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/99357401-9e2b-4b87-bdb9-fdea69a6f71f/texto",
+      "arquivo": "lei-12711-2012.html",
+      "obtido_em": "2026-12-16T21:50:50-03:00",
+      "sha256": "6fb4d9d623764b6938412b5ac5ee4fdc27dc507d8d614791f1fad5cb53ca9a1a"
+    },
+    "lei-12933-2013": {
+      "citacao": "Lei nº 12.933/2013",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/1e672e35-97f2-4165-ae38-d80d671f1a50/texto",
+      "arquivo": "lei-12933-2013.html",
+      "obtido_em": "2026-12-16T21:50:52-03:00",
+      "sha256": "d2e888251153e43ba0fc735b4ba6346fb3934372d175325eda935a8736fab5ec"
+    },
+    "decreto-8537-2015": {
+      "citacao": "Decreto nº 8.537/2015",
+      "origem": "Congresso, original",
+      "endereco": "https://normas.leg.br/api/public/binario/e64cb03a-5c33-41d5-99cb-1b55071e4496/texto",
+      "arquivo": "decreto-8537-2015.html",
+      "obtido_em": "2026-12-16T21:50:53-03:00",
+      "sha256": "0662d5a306a0190cf236c599d4df9a9b215d9ddf098b07c6b0192b651ddff0d4"
+    },
+    "lei-10048-2000": {
+      "citacao": "Lei nº 10.048/2000",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/cfe6a7ab-ee39-45f6-85b7-0fbbfa4024a3/texto",
+      "arquivo": "lei-10048-2000.html",
+      "obtido_em": "2026-12-16T21:50:55-03:00",
+      "sha256": "82db38f7e2f6c1d99c45eb68c6dc33bf9d28633a5b95c2bec293379e3a5ead63"
+    },
+    "lei-10098-2000": {
+      "citacao": "Lei nº 10.098/2000",
+      "origem": "Congresso, compilado",
+      "endereco": "https://normas.leg.br/api/public/binario/432d5ce2-5c99-46b5-8728-d10cd241a398/texto",
+      "arquivo": "lei-10098-2000.html",
+      "obtido_em": "2026-12-16T21:50:57-03:00",
+      "sha256": "425a1b50faee443f6ade3b1053af0ae2e97a76c49d0a789ed03e4120eba2f05e"
+    },
+    "decreto-5296-2004": {
+      "citacao": "Decreto nº 5.296/2004",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm",
+      "arquivo": "decreto-5296-2004.html",
+      "obtido_em": "2026-12-16T21:34:18-03:00",
+      "sha256": "2de123cd91c8e8e44928ab76986667abadf42b7ff1a96399808419935202226b"
+    },
+    "lei-13146-2015": {
+      "citacao": "Lei nº 13.146/2015",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "arquivo": "lei-13146-2015.html",
+      "obtido_em": "2026-12-16T21:52:29-03:00",
+      "sha256": "c86c2bff9957f1826affa64e790844d595b4e904997d77c90ec974e0342cc242"
+    },
+    "lei-7853-1989": {
+      "citacao": "Lei nº 7.853/1989",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/leis/l7853.htm",
+      "arquivo": "lei-7853-1989.html",
+      "obtido_em": "2026-12-16T21:53:00-03:00",
+      "sha256": "6270f1d788b16d111107b084b8e0830a6fa92e8cb36ac509c2ce9853c6ddfa55"
+    }
+  }
+}

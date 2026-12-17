@@ -69,3 +69,35 @@ Registramos aqui o que deu errado, o que nos surpreendeu e o que mudamos por cau
 - **O que aconteceu:** várias páginas do Planalto usam a codificação antiga do Windows (`windows-1252`) e não avisam.
 - **O que mudamos:** tentamos ler como UTF-8 e, se não der, usamos a do Windows.
 - **O que levamos:** um acento trocado atrapalha a busca por palavras, então vale resolver na entrada.
+
+## Passo 4: coleta das normas
+
+### O texto "atual" do portal estava atrasado em duas leis
+
+- **O que aconteceu:** o portal do Congresso marca o texto compilado como atual (`Current`). Ao comparar com o Planalto, vimos que o da Lei 7.853/1989 era de 2019, sem as mudanças da Lei 15.155/2025. O da Lei Brasileira de Inclusão não tinha a mudança que a Lei 15.280/2025 fez no art. 18.
+- **O que mudamos:** as duas passaram a vir do Planalto. Nenhuma norma entra na lista sem a data em que comparamos as duas fontes, e o programa avisa quando essa comparação passa de 90 dias.
+- **O que levamos:** o nome de um campo é uma promessa de quem publicou, não uma garantia. Dado importante merece uma segunda fonte.
+
+### O programa dizia que faltava um arquivo que estava lá
+
+- **O que aconteceu:** salvamos os cinco decretos, mas o programa continuou dizendo "falta salvar a página". Os arquivos tinham os nomes que escolhemos na hora, como `9508.html`.
+- **O que mudamos:** o coletor reconhece cada página pelo título e arruma o nome. Se não reconhecer um arquivo, ele avisa.
+- **O que levamos:** é melhor o programa se adaptar à pessoa do que exigir que ela digite um nome exato. E mensagem de erro precisa dizer o que foi encontrado, não só o que faltou.
+
+### A própria documentação dos dados trazia um endereço quebrado
+
+- **O que aconteceu:** a ficha de cada norma informa onde está o texto, mas o endereço devolve erro 404. O que funciona é o que a página do portal usa por dentro, com `public` no caminho.
+- **O que mudamos:** o coletor corrige o endereço, e os testes imitam esse erro para que ninguém desfaça a correção sem perceber.
+- **O que levamos:** quando a fonte tem um defeito conhecido, o teste deve reproduzir o defeito.
+
+### Nem toda mudança no arquivo é mudança na lei
+
+- **O que aconteceu:** as fichas por artigo trazem a data do dia. Comparar o arquivo inteiro acusaria uma mudança na Constituição todos os dias.
+- **O que mudamos:** nesses casos, a impressão digital usa só a parte dos artigos.
+- **O que levamos:** um alarme que toca sempre deixa de ser ouvido.
+
+### Parágrafos grudados escondiam artigos
+
+- **O que aconteceu:** ao tirar as marcações da página, dois parágrafos podem grudar, como em `1991Art. 93`. Nossa busca por "Art. 93" não encontrava esse caso, e os testes mostraram isso antes da primeira coleta real.
+- **O que mudamos:** ajustamos a busca e deixamos o caso nos testes.
+- **O que levamos:** separar bem os parágrafos vai ser essencial na próxima fase, quando dividirmos as normas em trechos.
