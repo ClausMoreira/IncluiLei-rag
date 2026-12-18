@@ -58,17 +58,30 @@ sources:
 - id: f17
   resource: /normas/lei-8742-1993.md
   title: Lei nº 8.742/1993, art. 26-A, inciso III
+- id: f18
+  resource: /normas/lei-8742-1993.md
+  title: Lei nº 8.742/1993, art. 26-E
+- id: f19
+  resource: /normas/lei-8742-1993.md
+  title: Lei nº 8.742/1993, art. 26-A, § 3º
+- id: f20
+  resource: /normas/lei-8742-1993.md
+  title: Lei nº 8.742/1993, art. 26-A, inciso I, alínea a
 generated:
   by: claude/opus-5.5
-  at: '2026-12-16T23:40:36-03:00'
+  at: '2026-12-18T20:36:24-03:00'
 verified:
 - by: human:ClausMoreira
   at: '2026-12-16T23:47:38-03:00'
+- by: human:ClausMoreira
+  at: '2026-12-18T20:40:26-03:00'
 x-incluilei-perguntas:
 - O que é o auxílio-inclusão?
 - Quem recebe BPC e arruma emprego fica sem nada?
 - Qual é o valor do auxílio-inclusão?
 - Dá para receber BPC e auxílio-inclusão juntos?
+- O auxílio-inclusão tem décimo terceiro?
+- O auxílio-inclusão de uma pessoa atrapalha o BPC de outra da família?
 ---
 
 # Auxílio-inclusão: para quem recebe BPC e começa a trabalhar
@@ -81,6 +94,8 @@ Quem pode trocar o BPC pelo auxílio-inclusão ao conseguir trabalho, o valor e 
 - Quem recebe BPC e arruma emprego fica sem nada?
 - Qual é o valor do auxílio-inclusão?
 - Dá para receber BPC e auxílio-inclusão juntos?
+- O auxílio-inclusão tem décimo terceiro?
+- O auxílio-inclusão de uma pessoa atrapalha o BPC de outra da família?
 
 ## Regras
 
@@ -92,6 +107,8 @@ Quem pode trocar o BPC pelo auxílio-inclusão ao conseguir trabalho, o valor e 
 - Quem teve o BPC suspenso por causa do trabalho também pode pedir, se recebeu o BPC nos 5 anos anteriores a esse trabalho. O pagamento não é retroativo. [^f11][^f12][^f13]
 - A pessoa precisa continuar atendendo às regras do BPC, inclusive a de renda da família. O salário dela, de até 2 salários mínimos por mês, não entra nessa conta. [^f14][^f15]
 - É preciso ter CPF regular e Cadastro Único atualizado na hora do pedido. [^f16][^f17]
+- O auxílio-inclusão não tem décimo terceiro nem desconto de contribuição. [^f18]
+- Se outra pessoa da família já recebe o BPC, o auxílio-inclusão e o salário de até 2 salários mínimos de quem recebe o auxílio não entram na conta da renda para ela continuar recebendo. [^f19][^f20]
 
 ## O que esta ficha não responde
 
@@ -117,3 +134,6 @@ Quem pode trocar o BPC pelo auxílio-inclusão ao conseguir trabalho, o valor e 
 [^f15]: [Lei nº 8.742/1993, art. 26-A, § 4º, inciso I](../normas/lei-8742-1993.md): "§ 4º Para fins de cálculo da renda familiar per capita de que trata o inciso IV do caput deste artigo, serão desconsideradas: (...) as remunerações obtidas pelo requerente em decorrência de exercício de atividade laboral, desde que o total recebido no mês seja igual ou inferior a 2 (dois) salários-mínimos"
 [^f16]: [Lei nº 8.742/1993, art. 26-A, inciso II](../normas/lei-8742-1993.md): "Terá direito à concessão do auxílio-inclusão de que trata o art. 94 da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), a pessoa com deficiência moderada ou grave que, cumulativamente: (...) tenha inscrição atualizada no CadÚnico no momento do requerimento do auxílio-inclusão"
 [^f17]: [Lei nº 8.742/1993, art. 26-A, inciso III](../normas/lei-8742-1993.md): "Terá direito à concessão do auxílio-inclusão de que trata o art. 94 da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), a pessoa com deficiência moderada ou grave que, cumulativamente: (...) tenha inscrição regular no CPF"
+[^f18]: [Lei nº 8.742/1993, art. 26-E](../normas/lei-8742-1993.md): "não está sujeito a desconto de qualquer contribuição e não gera direito a pagamento de abono anual"
+[^f19]: [Lei nº 8.742/1993, art. 26-A, § 3º](../normas/lei-8742-1993.md): "não serão considerados no cálculo da renda familiar mensal per capita de que tratam os §§ 3º e 11-A do art. 20 desta Lei para fins de manutenção de benefício de prestação continuada concedido anteriormente a outra pessoa do mesmo grupo familiar"
+[^f20]: [Lei nº 8.742/1993, art. 26-A, inciso I, alínea a](../normas/lei-8742-1993.md): "Terá direito à concessão do auxílio-inclusão de que trata o art. 94 da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), a pessoa com deficiência moderada ou grave que, cumulativamente: (...) que tenha remuneração limitada a 2 (dois) salários-mínimos"

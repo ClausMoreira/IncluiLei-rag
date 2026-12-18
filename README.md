@@ -53,7 +53,7 @@ Para baixar o texto oficial das normas:
 uv run python -m incluilei.coletor
 ```
 
-Sete normas precisam ser salvas pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md). Rodar de novo mostra o que mudou desde a última coleta.
+Catorze normas precisam ser salvas pelo navegador. O comando mostra quais são, e o passo a passo está em [dados/README.md](dados/README.md). Rodar de novo mostra o que mudou desde a última coleta.
 
 Para transformar os textos na base em OKF:
 

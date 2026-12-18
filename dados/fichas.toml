@@ -12,7 +12,7 @@ id = "quem-e-pessoa-com-deficiencia"
 titulo = "Quem é considerado pessoa com deficiência"
 descricao = "O que a lei entende por deficiência, como é a avaliação e quais condições já foram reconhecidas."
 assunto = "regras-gerais"
-perguntas = ["O que a lei considera deficiência?", "Autismo é deficiência?", "Visão monocular é deficiência?", "Surdez em um ouvido só é deficiência?", "Fibromialgia é deficiência?", "Diabetes tipo 1 é deficiência?", "O cordão de girassol é obrigatório?"]
+perguntas = ["O que a lei considera deficiência?", "Autismo é deficiência?", "Visão monocular é deficiência?", "Surdez em um ouvido só é deficiência?", "Fibromialgia é deficiência?", "Diabetes tipo 1 é deficiência?", "Síndrome de Tourette é deficiência?", "O cordão de girassol é obrigatório?"]
 fora = ["Se uma pessoa específica tem deficiência. Isso depende de avaliação profissional.", "Regras de estados e municípios."]
 
 [[ficha.regra]]
@@ -43,18 +43,22 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Ter fibromialgia, fadiga crônica ou síndrome complexa de dor regional não torna a pessoa, automaticamente, pessoa com deficiência. Ela pode ser equiparada depois de uma avaliação biopsicossocial feita por profissionais de áreas diferentes."
+texto = "Ter fibromialgia, fadiga crônica, síndrome complexa de dor regional ou outra doença correlata não torna a pessoa, automaticamente, pessoa com deficiência. Ela pode ser equiparada depois de uma avaliação biopsicossocial feita por profissionais de áreas diferentes."
 provas = [
   { norma = "lei-14705-2023", artigo = "1", trecho = "Síndrome de Fibromialgia ou Fadiga Crônica ou por Síndrome Complexa de Dor Regional ou outras doenças correlatas" },
   { norma = "lei-14705-2023", artigo = "1-C", trecho = "à pessoa com deficiência fica condicionada à realização de avaliação biopsicossocial por equipe multiprofissional e interdisciplinar" },
 ]
 
 [[ficha.regra]]
-texto = "Ter diabetes tipo 1 também não basta. A pessoa só é enquadrada como pessoa com deficiência se atender aos critérios do Estatuto da Pessoa com Deficiência. A lei que diz isso só passa a valer 180 dias depois de publicada."
+texto = "Ter diabetes tipo 1 também não basta. A pessoa só é enquadrada como pessoa com deficiência se atender aos critérios do Estatuto da Pessoa com Deficiência. A lei que diz isso vale a partir de 26/12/2026."
 provas = [
   { norma = "lei-15439-2026", artigo = "2", trecho = "O enquadramento da pessoa com diabetes mellitus tipo 1 como pessoa com deficiência, para quaisquer fins, é condicionado ao atendimento dos critérios estabelecidos na Lei nº 13.146" },
   { norma = "lei-15439-2026", artigo = "10", trecho = "180 (cento e oitenta) dias de sua publicação oficial" },
 ]
+
+[[ficha.regra]]
+texto = "A pessoa com síndrome de Tourette é considerada pessoa com deficiência quando os sintomas comprometem de forma significativa a funcionalidade e a participação social dela. Isso é verificado em uma avaliação biopsicossocial."
+provas = [{ norma = "lei-15492-2026", artigo = "1", trecho = "deverá ser considerada pessoa com deficiência, para todos os efeitos legais, quando os sintomas comprometerem significativamente sua funcionalidade e participação social, conforme avaliação biopsicossocial" }]
 
 [[ficha.regra]]
 texto = "O cordão de girassol identifica pessoas com deficiências ocultas. O uso é opcional, e quem não usa não perde direitos. Ele não substitui um documento que comprove a deficiência, se for pedido."
@@ -64,10 +68,12 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Discriminar alguém por causa da deficiência é crime, com pena de 1 a 3 anos de reclusão e multa."
+texto = "Discriminar alguém por causa da deficiência é crime, com pena de 1 a 3 anos de reclusão e multa. Se for por meio de comunicação social ou de qualquer tipo de publicação, a pena é de 2 a 5 anos de reclusão e multa."
 provas = [
   { norma = "lei-13146-2015", artigo = "88", trecho = "Praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência" },
   { norma = "lei-13146-2015", artigo = "88", trecho = "Pena - reclusão, de 1 (um) a 3 (três) anos, e multa." },
+  { norma = "lei-13146-2015", artigo = "88", trecho = "cometido por intermédio de meios de comunicação social ou de publicação de qualquer natureza" },
+  { norma = "lei-13146-2015", artigo = "88", trecho = "Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa." },
 ]
 
 # ----------------------------------------------------------------------
@@ -76,8 +82,8 @@ id = "bpc"
 titulo = "BPC: quem tem direito e o que é preciso"
 descricao = "Regras do Benefício de Prestação Continuada para a pessoa com deficiência: renda, avaliação, cadastro e o que faz o benefício parar."
 assunto = "beneficios"
-perguntas = ["Quem pode receber o BPC?", "Qual é a renda máxima para o BPC?", "Duas pessoas da mesma casa podem receber BPC?", "Perco o BPC se começar a trabalhar?", "O que fazer se o INSS negar o BPC?", "Estrangeiro pode receber o BPC?"]
-fora = ["O valor atual do salário mínimo.", "Em quais casos o limite de renda já foi ampliado para até meio salário mínimo.", "Decisões da Justiça sobre famílias com renda acima do limite.", "O andamento de um pedido no INSS.", "O calendário da biometria e da nova Carteira de Identidade Nacional (CIN), que está em portarias fora desta base."]
+perguntas = ["Quem pode receber o BPC?", "Qual é a renda máxima para o BPC?", "Duas pessoas da mesma casa podem receber BPC?", "Perco o BPC se começar a trabalhar?", "O que fazer se o INSS negar o BPC?", "Estrangeiro pode receber o BPC?", "O Bolsa Família entra na conta da renda do BPC?", "O BPC tem décimo terceiro?", "O BPC vira pensão quando a pessoa morre?", "O INSS me notificou sobre o BPC. Qual é o prazo?"]
+fora = ["O valor atual do salário mínimo.", "Em quais casos o limite de renda já foi ampliado para até meio salário mínimo.", "Decisões da Justiça sobre famílias com renda acima do limite ou sobre o Bolsa Família na conta da renda.", "O andamento de um pedido no INSS.", "O calendário da biometria e da nova Carteira de Identidade Nacional (CIN), que está em portarias fora desta base."]
 
 [[ficha.regra]]
 texto = "O BPC paga um salário mínimo por mês à pessoa com deficiência que comprovar que nem ela nem a família têm como garantir o sustento. A mesma regra vale para idosos com 65 anos ou mais."
@@ -118,6 +124,13 @@ provas = [
 ]
 
 [[ficha.regra]]
+texto = "O Bolsa Família entra na conta da renda. Se só ele fizer a renda passar do limite, o INSS pode refazer a conta sem esse valor. Para isso, quem pede o BPC, ou o representante legal, precisa ser o responsável familiar do Bolsa Família e marcar no formulário a opção de sair do programa. A saída só acontece se o BPC for concedido."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "4", trecho = "a soma dos rendimentos auferidos mensalmente pelos membros da família, vedadas as deduções não previstas em Lei" },
+  { norma = "decreto-6214-2007", artigo = "4", trecho = "Se só ele fizer a renda passar do limite, o INSS refaz a conta sem esse valor" },
+]
+
+[[ficha.regra]]
 texto = "O impedimento precisa ser de longo prazo, com efeitos por pelo menos 2 anos. O INSS avalia a deficiência com médicos peritos e assistentes sociais."
 provas = [
   { norma = "lei-8742-1993", artigo = "20", trecho = "aquele que produza efeitos pelo prazo mínimo de 2 (dois) anos" },
@@ -142,6 +155,13 @@ texto = "Quando a pessoa com deficiência começa a trabalhar com remuneração,
 provas = [
   { norma = "lei-8742-1993", artigo = "21-A", trecho = "será suspenso pelo órgão concedente quando a pessoa com deficiência exercer atividade remunerada, inclusive na condição de microempreendedor individual" },
   { norma = "lei-8742-1993", artigo = "21-A", trecho = "quando for o caso, encerrado o prazo de pagamento do seguro-desemprego e não tendo o beneficiário adquirido direito a qualquer benefício previdenciário, poderá ser requerida a continuidade do pagamento do benefício suspenso, sem necessidade de realização de perícia médica" },
+]
+
+[[ficha.regra]]
+texto = "Vale pedir logo a volta do BPC suspenso por causa do trabalho. Se o pedido for feito em até 90 dias, o pagamento conta desde o dia seguinte ao fim do trabalho, da atividade ou do seguro-desemprego. Depois de 90 dias, conta só a partir da data do pedido."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "47-A", trecho = "a partir do dia imediatamente posterior, conforme o caso, da cessação do contrato de trabalho, do encerramento da atividade empresarial" },
+  { norma = "decreto-6214-2007", artigo = "47-A", trecho = "a partir da data do protocolo do requerimento, quando requerido após noventa dias" },
 ]
 
 [[ficha.regra]]
@@ -174,8 +194,38 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Se o pedido for negado, cabe recurso em até 30 dias depois de receber a comunicação."
-provas = [{ norma = "decreto-6214-2007", artigo = "36", trecho = "no prazo de trinta dias, a contar do recebimento da comunicação" }]
+texto = "Quando o INSS notifica quem recebe o BPC, o prazo conta a partir da ciência da notificação. São 30 dias para apresentar defesa, 30 dias para agendar a reavaliação da deficiência e 90 dias para registrar a biometria. Quem perde o prazo tem o BPC suspenso e ainda tem 30 dias para resolver a pendência. Depois disso, o BPC é encerrado."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "47-D", trecho = "trinta dias para apresentar a defesa" },
+  { norma = "decreto-6214-2007", artigo = "47-D", trecho = "trinta dias para realizar o agendamento da reavaliação da deficiência" },
+  { norma = "decreto-6214-2007", artigo = "47-D", trecho = "noventa dias para efetivar o registro biométrico" },
+  { norma = "decreto-6214-2007", artigo = "47-E", trecho = "for notificado e não apresentar defesa" },
+  { norma = "decreto-6214-2007", artigo = "47-E", trecho = "não efetivarem o registro biométrico em uma das bases de dados autorizadas para esse fim no prazo de noventa dias" },
+  { norma = "decreto-6214-2007", artigo = "48", trecho = "trinta dias após a suspensão, caso o beneficiário, o seu responsável legal ou o seu procurador, durante esse período, não:" },
+]
+
+[[ficha.regra]]
+texto = "Se o INSS não conseguir comprovar que a pessoa recebeu a notificação, o valor do BPC é bloqueado. Para desbloquear, é preciso entrar em contato com o INSS. Sem esse contato em 30 dias, o benefício é suspenso."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "47-C", trecho = "Na hipótese de o INSS não poder comprovar a ciência da notificação enviada de que trata o art. 47-B no prazo de trinta dias, o valor do benefício será bloqueado." },
+  { norma = "decreto-6214-2007", artigo = "47-C", trecho = "O valor do benefício será desbloqueado após o contato do beneficiário, do seu responsável legal ou do seu procurador com o INSS" },
+  { norma = "decreto-6214-2007", artigo = "47-E", trecho = "no prazo de trinta dias, contado da data do bloqueio" },
+]
+
+[[ficha.regra]]
+texto = "O BPC não tem décimo terceiro nem desconto de contribuição. Ele também não vira pensão por morte. O valor que a pessoa tinha a receber e não recebeu em vida é pago aos herdeiros."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "22", trecho = "não está sujeito a desconto de qualquer contribuição e não gera direito ao pagamento de abono anual" },
+  { norma = "decreto-6214-2007", artigo = "23", trecho = "é intransferível, não gerando direito à pensão por morte aos herdeiros ou sucessores" },
+  { norma = "decreto-6214-2007", artigo = "23", trecho = "O valor do resíduo não recebido em vida pelo beneficiário será pago aos seus herdeiros ou sucessores" },
+]
+
+[[ficha.regra]]
+texto = "Se o pedido for negado ou o BPC for encerrado, cabe recurso em até 30 dias depois de receber a comunicação."
+provas = [
+  { norma = "decreto-6214-2007", artigo = "36", trecho = "no prazo de trinta dias, a contar do recebimento da comunicação" },
+  { norma = "decreto-6214-2007", artigo = "48", trecho = "deverá ser comunicado sobre os motivos da cessação do benefício e sobre o prazo de trinta dias para a interposição de recurso" },
+]
 
 [[ficha.regra]]
 texto = "Na Justiça, a perícia usa os mesmos instrumentos e critérios do INSS, na forma da lei. Se aparecer um documento decisivo que o INSS não analisou, o processo é suspenso para nova análise do INSS, em até 60 dias."
@@ -197,7 +247,7 @@ id = "auxilio-inclusao"
 titulo = "Auxílio-inclusão: para quem recebe BPC e começa a trabalhar"
 descricao = "Quem pode trocar o BPC pelo auxílio-inclusão ao conseguir trabalho, o valor e o que não pode ser somado."
 assunto = "beneficios"
-perguntas = ["O que é o auxílio-inclusão?", "Quem recebe BPC e arruma emprego fica sem nada?", "Qual é o valor do auxílio-inclusão?", "Dá para receber BPC e auxílio-inclusão juntos?"]
+perguntas = ["O que é o auxílio-inclusão?", "Quem recebe BPC e arruma emprego fica sem nada?", "Qual é o valor do auxílio-inclusão?", "Dá para receber BPC e auxílio-inclusão juntos?", "O auxílio-inclusão tem décimo terceiro?", "O auxílio-inclusão de uma pessoa atrapalha o BPC de outra da família?"]
 fora = ["O valor em reais, que depende do salário mínimo.", "O passo a passo do pedido."]
 
 [[ficha.regra]]
@@ -255,6 +305,17 @@ provas = [
   { norma = "lei-8742-1993", artigo = "26-A", trecho = "tenha inscrição regular no CPF" },
 ]
 
+[[ficha.regra]]
+texto = "O auxílio-inclusão não tem décimo terceiro nem desconto de contribuição."
+provas = [{ norma = "lei-8742-1993", artigo = "26-E", trecho = "não está sujeito a desconto de qualquer contribuição e não gera direito a pagamento de abono anual" }]
+
+[[ficha.regra]]
+texto = "Se outra pessoa da família já recebe o BPC, o auxílio-inclusão e o salário de até 2 salários mínimos de quem recebe o auxílio não entram na conta da renda para ela continuar recebendo."
+provas = [
+  { norma = "lei-8742-1993", artigo = "26-A", trecho = "não serão considerados no cálculo da renda familiar mensal per capita de que tratam os §§ 3º e 11-A do art. 20 desta Lei para fins de manutenção de benefício de prestação continuada concedido anteriormente a outra pessoa do mesmo grupo familiar" },
+  { norma = "lei-8742-1993", artigo = "26-A", trecho = "que tenha remuneração limitada a 2 (dois) salários-mínimos" },
+]
+
 # ----------------------------------------------------------------------
 [[ficha]]
 id = "aposentadoria"
@@ -262,7 +323,7 @@ titulo = "Aposentadoria da pessoa com deficiência no INSS"
 descricao = "Tempo de contribuição, idade e cálculo da aposentadoria da pessoa com deficiência no regime geral."
 assunto = "beneficios"
 perguntas = ["Com quantos anos a pessoa com deficiência se aposenta?", "Quantos anos de contribuição são necessários?", "O grau da deficiência muda a aposentadoria?", "E se a deficiência surgiu depois que comecei a trabalhar?"]
-fora = ["Aposentadoria de servidores públicos, que têm regime próprio.", "A conta para um caso específico. As tabelas de conversão estão nos arts. 70-E e 70-F do Decreto nº 3.048/1999.", "Qual é o grau da deficiência de alguém, que só a perícia define."]
+fora = ["Aposentadoria de servidores públicos, que têm regime próprio.", "A conta para um caso específico. As tabelas de conversão estão nos arts. 70-E e 70-F do Decreto nº 3.048/1999.", "Qual é o grau da deficiência de alguém, que só a perícia define.", "Como se calcula o salário de benefício, que é a base do valor. Ele não é o salário que a pessoa recebe hoje."]
 
 [[ficha.regra]]
 texto = "Deficiência grave: 25 anos de contribuição para homem e 20 para mulher."
@@ -333,7 +394,7 @@ titulo = "Impostos na compra de carro"
 descricao = "Isenção de IPI e de IOF e alíquota zero de IBS, CBS e Imposto Seletivo na compra de carro por pessoa com deficiência ou com autismo."
 assunto = "impostos"
 perguntas = ["Pessoa com deficiência paga IPI no carro?", "Quem tem autismo leve tem direito ao desconto?", "Qual é o preço máximo do carro?", "De quanto em quanto tempo posso comprar com isenção?", "Até quando vale a isenção de IPI?"]
-fora = ["ICMS e IPVA, que são estaduais.", "O IPI dos carros a partir de 2027 e a data em que o IBS, a CBS e o Imposto Seletivo são cobrados em cada etapa da reforma tributária.", "Se uma pessoa específica vai conseguir a isenção."]
+fora = ["ICMS e IPVA, que são estaduais.", "O IPI dos carros a partir de 2027 e a data em que o IBS e a CBS são cobrados em cada etapa da reforma tributária.", "Se uma pessoa específica vai conseguir a isenção."]
 
 [[ficha.regra]]
 texto = "IPI: têm isenção as pessoas com deficiência física, visual, auditiva ou mental severa ou profunda e as pessoas com autismo. A compra pode ser feita pelo representante legal."
@@ -446,10 +507,19 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Imposto Seletivo: a alíquota é zero para quem tiver o direito ao benefício do IBS e da CBS reconhecido pela Receita Federal. Para a pessoa com deficiência ou com autismo, o carro pode custar até R$ 200.000,00."
+texto = "Imposto Seletivo: as alíquotas para carros valem a partir de 02/02/2027. A alíquota é zero para quem tiver o direito ao benefício do IBS e da CBS reconhecido pela Receita Federal. Para a pessoa com deficiência ou com autismo, o carro pode custar até R$ 200.000,00."
 provas = [
+  { norma = "lei-15588-2026", artigo = "40", trecho = "a partir de 2 de fevereiro de 2027, quanto ao disposto no Capítulo IV" },
+  { norma = "lei-15588-2026", artigo = "20", trecho = "veículos adquiridos por Pessoas com Deficiência ou com Transtorno do Espectro Autista" },
   { norma = "lei-complementar-214-2025", artigo = "420", trecho = "A alíquota do Imposto Seletivo fica reduzida a zero para veículos que sejam destinados a adquirentes cujo direito ao benefício do regime diferenciado de que trata o art. 149 desta Lei Complementar haja sido reconhecido pela RFB" },
   { norma = "lei-complementar-214-2025", artigo = "420", trecho = "alcança veículo cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções, não seja superior a R$ 200.000,00 (duzentos mil reais)" },
+]
+
+[[ficha.regra]]
+texto = "IPI, IBS e CBS: os acessórios opcionais que não são equipamentos originais do carro pagam imposto normalmente."
+provas = [
+  { norma = "lei-8989-1995", artigo = "5", trecho = "O imposto incidirá normalmente sobre quaisquer acessórios opcionais que não sejam equipamentos originais do veículo adquirido." },
+  { norma = "lei-complementar-214-2025", artigo = "154", trecho = "Os tributos incidirão normalmente sobre quaisquer acessórios opcionais que não sejam equipamentos originais do automóvel adquirido." },
 ]
 
 # ----------------------------------------------------------------------
@@ -475,8 +545,15 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Para dispensar sem justa causa um empregado com deficiência, a empresa precisa antes contratar outra pessoa com deficiência ou reabilitada. A regra também vale para o fim de contratos com prazo de mais de 90 dias."
-provas = [{ norma = "lei-8213-1991", artigo = "93", trecho = "ao final de contrato por prazo determinado de mais de 90 (noventa) dias e a dispensa imotivada em contrato por prazo indeterminado somente poderão ocorrer após a contratação de outro trabalhador com deficiência ou beneficiário reabilitado da Previdência Social" }]
+texto = "Na empresa com 100 ou mais empregados, a lei só permite dispensar sem justa causa o trabalhador com deficiência ou reabilitado depois da contratação de outro trabalhador com deficiência ou reabilitado. A regra também vale para o fim de contratos com prazo de mais de 90 dias."
+provas = [
+  { norma = "lei-8213-1991", artigo = "93", trecho = "A empresa com 100 (cem) ou mais empregados está obrigada" },
+  { norma = "lei-8213-1991", artigo = "93", trecho = "A dispensa de pessoa com deficiência ou de beneficiário reabilitado da Previdência Social ao final de contrato por prazo determinado de mais de 90 (noventa) dias e a dispensa imotivada em contrato por prazo indeterminado somente poderão ocorrer após a contratação de outro trabalhador com deficiência ou beneficiário reabilitado da Previdência Social" },
+]
+
+[[ficha.regra]]
+texto = "O Tribunal Superior do Trabalho (TST) tem aceitado a dispensa sem substituto quando a empresa continua cumprindo a cota. O tribunal ainda vai fixar uma tese sobre isso, que valerá para todos os casos."
+provas = [{ norma = "lei-8213-1991", artigo = "93", trecho = "O TST tem decidido que a empresa pode dispensar sem contratar substituto, se continuar cumprindo a cota." }]
 
 [[ficha.regra]]
 texto = "O aprendiz com deficiência não conta para a cota."
@@ -507,8 +584,9 @@ perguntas = ["Quantas vagas de concurso são reservadas?", "Posso pedir prova ad
 fora = ["Concursos de estados e municípios, que têm leis próprias.", "Prazos e documentos de um edital específico."]
 
 [[ficha.regra]]
-texto = "Nos concursos da administração federal, pelo menos 5% das vagas são reservadas para pessoas com deficiência. O limite máximo é de 20%."
+texto = "Nos concursos e nas contratações temporárias da administração federal, pelo menos 5% das vagas são reservadas para pessoas com deficiência. Nos concursos, o limite máximo é de 20%."
 provas = [
+  { norma = "decreto-9508-2018", artigo = "1", trecho = "e para a contratação por tempo determinado para atender necessidade temporária de excepcional interesse público, no âmbito da administração pública federal direta e indireta" },
   { norma = "decreto-9508-2018", artigo = "1", trecho = "Ficam reservadas às pessoas com deficiência, no mínimo, cinco por cento das vagas oferecidas para o provimento de cargos efetivos" },
   { norma = "lei-8112-1990", artigo = "5", trecho = "para tais pessoas serão reservadas até 20% (vinte por cento) das vagas oferecidas no concurso" },
 ]
@@ -560,7 +638,7 @@ id = "autismo"
 titulo = "Direitos da pessoa com autismo"
 descricao = "Reconhecimento como pessoa com deficiência, carteira Ciptea, escola, saúde e atendimento prioritário."
 assunto = "autismo"
-perguntas = ["Autista tem os mesmos direitos da pessoa com deficiência?", "O que é a Ciptea e como conseguir?", "A escola pode recusar aluno com autismo?", "Autista tem direito a acompanhante na escola?", "O plano de saúde pode recusar autista?"]
+perguntas = ["Autista tem os mesmos direitos da pessoa com deficiência?", "O que é a Ciptea e como conseguir?", "A escola pode recusar aluno com autismo?", "Autista tem direito a acompanhante na escola?", "O plano de saúde pode recusar autista?", "O plano de saúde pode cobrar mais caro de autista?"]
 fora = ["Orientação sobre diagnóstico ou tratamento.", "Onde emitir a Ciptea em cada cidade.", "Quais terapias o plano de saúde precisa cobrir."]
 
 [[ficha.regra]]
@@ -610,8 +688,13 @@ texto = "O gestor escolar que recusar a matrícula de aluno com autismo ou com q
 provas = [{ norma = "lei-12764-2012", artigo = "7", trecho = "que recusar a matrícula de aluno com transtorno do espectro autista, ou qualquer outro tipo de deficiência, será punido com multa de 3 (três) a 20 (vinte) salários-mínimos" }]
 
 [[ficha.regra]]
-texto = "O plano de saúde não pode impedir a entrada de alguém por ter autismo."
-provas = [{ norma = "lei-12764-2012", artigo = "5", trecho = "não será impedida de participar de planos privados de assistência à saúde em razão de sua condição de pessoa com deficiência" }]
+texto = "O plano de saúde não pode impedir a entrada de alguém por ter autismo nem cobrar mais caro por isso. Quem impede, dificulta ou cobra valor diferente comete crime, com pena de 2 a 5 anos de reclusão e multa."
+provas = [
+  { norma = "lei-12764-2012", artigo = "5", trecho = "não será impedida de participar de planos privados de assistência à saúde em razão de sua condição de pessoa com deficiência" },
+  { norma = "lei-13146-2015", artigo = "23", trecho = "inclusive por meio de cobrança de valores diferenciados por planos e seguros privados de saúde, em razão de sua condição" },
+  { norma = "lei-7853-1989", artigo = "8", trecho = "Incorre nas mesmas penas quem impede ou dificulta o ingresso de pessoa com deficiência em planos privados de assistência à saúde, inclusive com cobrança de valores diferenciados" },
+  { norma = "lei-7853-1989", artigo = "8", trecho = "Constitui crime punível com reclusão de 2 (dois) a 5 (cinco) anos e multa" },
+]
 
 [[ficha.regra]]
 texto = "A pessoa com autismo tem atendimento prioritário e assento reservado no transporte coletivo."
@@ -634,9 +717,10 @@ texto = "A escola ou faculdade particular não pode cobrar nada a mais, nem na m
 provas = [{ norma = "lei-13146-2015", artigo = "28", trecho = "sendo vedada a cobrança de valores adicionais de qualquer natureza em suas mensalidades, anuidades e matrículas no cumprimento dessas determinações" }]
 
 [[ficha.regra]]
-texto = "Recusar, cancelar ou dificultar a matrícula por causa da deficiência, ou cobrar a mais por isso, é crime em escola pública ou particular. A pena é de 2 a 5 anos de reclusão e multa."
+texto = "Recusar, cancelar ou dificultar a matrícula por causa da deficiência, ou cobrar a mais por isso, é crime em escola pública ou particular. A pena é de 2 a 5 anos de reclusão e multa, e aumenta em 1/3 se a vítima tem menos de 18 anos."
 provas = [
   { norma = "lei-7853-1989", artigo = "8", trecho = "recusar, cobrar valores adicionais, suspender, procrastinar, cancelar ou fazer cessar inscrição de aluno em estabelecimento de ensino de qualquer curso ou grau, público ou privado, em razão de sua deficiência" },
+  { norma = "lei-7853-1989", artigo = "8", trecho = "Se o crime for praticado contra pessoa com deficiência menor de 18 (dezoito) anos, a pena é agravada em 1/3 (um terço)" },
   { norma = "lei-7853-1989", artigo = "8", trecho = "Constitui crime punível com reclusão de 2 (dois) a 5 (cinco) anos e multa" },
 ]
 
@@ -656,14 +740,14 @@ provas = [
 ]
 
 [[ficha.regra]]
-texto = "Nas instituições federais de ensino superior, metade das vagas (50%) é para quem fez todo o ensino médio em escola pública. Dentro dessas vagas, há reserva para pessoas com deficiência, na proporção da população do estado medida pelo IBGE."
+texto = "Nas instituições federais de ensino superior ligadas ao Ministério da Educação, pelo menos metade das vagas (50%) é para quem fez todo o ensino médio em escola pública ou em escola comunitária do campo conveniada com o poder público. Dentro dessas vagas, há reserva para pessoas com deficiência, na proporção da população do estado medida pelo IBGE."
 provas = [
-  { norma = "lei-12711-2012", artigo = "1", trecho = "no mínimo 50% (cinquenta por cento) de suas vagas para estudantes que tenham cursado integralmente o ensino médio em escolas públicas" },
+  { norma = "lei-12711-2012", artigo = "1", trecho = "no mínimo 50% (cinquenta por cento) de suas vagas para estudantes que tenham cursado integralmente o ensino médio em escolas públicas ou em escolas comunitárias que atuam no âmbito da educação do campo conveniadas com o poder público" },
   { norma = "lei-12711-2012", artigo = "3", trecho = "por autodeclarados pretos, pardos, indígenas e quilombolas e por pessoas com deficiência, nos termos da legislação, em proporção ao total de vagas no mínimo igual à proporção respectiva de pretos, pardos, indígenas e quilombolas e de pessoas com deficiência na população da unidade da Federação onde está instalada a instituição, segundo o último censo" },
 ]
 
 [[ficha.regra]]
-texto = "Nos cursos técnicos de nível médio das instituições federais, metade das vagas (50%) é para quem fez todo o ensino fundamental em escola pública. Dentro delas, também há reserva para pessoas com deficiência, na proporção da população do estado."
+texto = "Nos cursos técnicos de nível médio das instituições federais, pelo menos metade das vagas (50%) é para quem fez todo o ensino fundamental em escola pública. Dentro delas, também há reserva para pessoas com deficiência, na proporção da população do estado."
 provas = [
   { norma = "lei-12711-2012", artigo = "4", trecho = "no mínimo 50% (cinquenta por cento) de suas vagas para estudantes que cursaram integralmente o ensino fundamental em escolas públicas" },
   { norma = "lei-12711-2012", artigo = "5", trecho = "em proporção ao total de vagas no mínimo igual à proporção respectiva de pretos, pardos, indígenas e quilombolas e de pessoas com deficiência na população da unidade da Federação onde está instalada a instituição" },
@@ -679,8 +763,8 @@ id = "meia-entrada"
 titulo = "Meia-entrada em cinema, shows e eventos"
 descricao = "Quem paga meia, o que apresentar e a regra para o acompanhante."
 assunto = "educacao-e-cultura"
-perguntas = ["Pessoa com deficiência paga meia-entrada?", "O acompanhante também paga meia?", "Que documento preciso levar?", "Pode acabar a meia-entrada de um evento?"]
-fora = ["Leis estaduais e municipais, que podem ser mais vantajosas.", "Gratuidade em eventos específicos."]
+perguntas = ["Pessoa com deficiência paga meia-entrada?", "O acompanhante também paga meia?", "Que documento preciso levar?", "Pode acabar a meia-entrada de um evento?", "O site pode dificultar a compra da meia-entrada?"]
+fora = ["Leis estaduais e municipais, que podem ser mais vantajosas.", "Gratuidade em eventos específicos.", "Se o evento aceita outro comprovante, como laudo médico ou Ciptea. O decreto não cita esses documentos."]
 
 [[ficha.regra]]
 texto = "A pessoa com deficiência paga meia-entrada. O acompanhante também, quando ele for necessário."
@@ -700,12 +784,30 @@ texto = "Por enquanto, para o acompanhante pagar meia, basta a pessoa com defici
 provas = [{ norma = "decreto-8537-2015", artigo = "6", trecho = "Enquanto não for instituída a avaliação de que trata o § 2º, com a identificação da necessidade ou não de acompanhante para cada caso, o benefício de que trata o § 3º será concedido mediante declaração da necessidade de acompanhamento pela pessoa com deficiência ou, na sua impossibilidade, por seu acompanhante" }]
 
 [[ficha.regra]]
-texto = "A meia-entrada é garantida em 40% dos ingressos de cada evento. Depois disso, o evento pode deixar de vender meia. Mas, se não informar quantas meias existem e quando elas acabaram, a meia vale mesmo acima desse limite."
+texto = "A meia-entrada é garantida em 40% dos ingressos de cada evento. Quando essa parte acaba, o evento pode deixar de vender meia. Mas, se não informar quantas meias existem e quando elas acabaram, a meia vale mesmo acima desse limite."
 provas = [
   { norma = "lei-12933-2013", artigo = "1", trecho = "A concessão do direito ao benefício da meia-entrada é assegurada em 40% (quarenta por cento) do total dos ingressos disponíveis para cada evento." },
   { norma = "decreto-8537-2015", artigo = "10", trecho = "contemplando o público em geral e os beneficiários da meia-entrada, até limite de que trata o art. 9º" },
   { norma = "decreto-8537-2015", artigo = "11", trecho = "Na ausência das informações previstas no inciso II do caput, será garantido ao jovem de baixa-renda, aos estudantes, às pessoas com deficiência e ao seu acompanhante, quando necessário, o benefício da meia-entrada, independentemente do percentual referido no caput do art. 9º." },
   { norma = "decreto-8537-2015", artigo = "11", trecho = "o aviso de que houve o esgotamento dos ingressos disponíveis aos beneficiários da meia-entrada" },
+]
+
+[[ficha.regra]]
+texto = "As meias-entradas ficam reservadas do início das vendas até 48 horas antes do evento. Se o local tiver capacidade para mais de 10 mil pessoas, a reserva vai até 72 horas antes. Depois desse prazo, elas disputam a venda com o público em geral."
+provas = [
+  { norma = "decreto-8537-2015", artigo = "10", trecho = "deverão ser reservados aos beneficiários a partir do início das vendas até quarenta e oito horas antes de cada evento" },
+  { norma = "decreto-8537-2015", artigo = "10", trecho = "capacidade superior a dez mil pessoas, o prazo de que trata o caput será de setenta e duas horas" },
+  { norma = "decreto-8537-2015", artigo = "10", trecho = "a venda deverá ser realizada conforme demanda, contemplando o público em geral e os beneficiários da meia-entrada" },
+]
+
+[[ficha.regra]]
+texto = "É abusivo reduzir ou dificultar o acesso à meia-entrada, por exemplo com um cadastro muito mais difícil do que o dos outros compradores ou com uma taxa que atrapalhe esse direito. Ingressos promocionais não contam como meia-entrada. Esta regra não vale para eventos esportivos."
+provas = [
+  { norma = "decreto-13108-2026", artigo = "8", trecho = "É abusiva qualquer prática que reduza ou dificulte o acesso ao benefício da meia-entrada" },
+  { norma = "decreto-13108-2026", artigo = "8", trecho = "alegação de obstáculos operacionais, tecnológicos ou cadastrais que dificultem desproporcionalmente a aquisição do benefício em relação aos demais consumidores" },
+  { norma = "decreto-13108-2026", artigo = "8", trecho = "cobrança de taxa acessória que cerceie o exercício do direito à meia-entrada" },
+  { norma = "decreto-13108-2026", artigo = "10", trecho = "não poderão ser contabilizados para fins de cumprimento do percentual de ingressos destinados aos beneficiários de meia-entrada" },
+  { norma = "decreto-13108-2026", artigo = "1", trecho = "não se aplica à comercialização de ingressos para eventos esportivos" },
 ]
 
 [[ficha.regra]]
@@ -741,9 +843,10 @@ texto = "Se não houver caixa, guichê ou atendente específico, a pessoa com pr
 provas = [{ norma = "lei-10048-2000", artigo = "1", trecho = "deverão ser atendidas imediatamente após a conclusão do atendimento que estiver em andamento, antes de quaisquer outras pessoas" }]
 
 [[ficha.regra]]
-texto = "Para a pessoa com deficiência, a prioridade vale em todas as instituições e serviços de atendimento ao público. Para os outros grupos, a lei cita repartições públicas, concessionárias de serviços públicos e bancos."
+texto = "Para a pessoa com deficiência, inclusive com autismo, a prioridade vale em todas as instituições e serviços de atendimento ao público. Para os outros grupos, como idosos e gestantes, a lei cita repartições públicas, concessionárias de serviços públicos e bancos."
 provas = [
   { norma = "lei-13146-2015", artigo = "9", trecho = "atendimento em todas as instituições e serviços de atendimento ao público" },
+  { norma = "lei-12764-2012", artigo = "1", trecho = "A pessoa com transtorno do espectro autista é considerada pessoa com deficiência, para todos os efeitos legais." },
   { norma = "lei-10048-2000", artigo = "2", trecho = "As repartições públicas e empresas concessionárias de serviços públicos estão obrigadas a dispensar atendimento prioritário" },
   { norma = "lei-10048-2000", artigo = "2", trecho = "É assegurada, em todas as instituições financeiras, a prioridade de atendimento" },
 ]

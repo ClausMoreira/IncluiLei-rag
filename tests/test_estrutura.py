@@ -36,6 +36,16 @@ def test_le_o_numero_do_artigo(linha, esperado):
     assert numero_do_artigo(linha) == esperado
 
 
+def test_link_de_producao_de_efeitos_nao_e_ementa_nem_nome_de_capitulo():
+    """A Lei 15.588/2026 repete esse link no topo e embaixo de cada capítulo."""
+    norma = estruturar_paragrafos(
+        ["LEI Nº 15.588, DE 2026", "Produção de efeitos", "Institui algo.", "CAPÍTULO IV"]
+        + ["Produção de efeitos", "DO IMPOSTO SELETIVO", "Art. 1º Texto."]
+    )
+    assert norma.ementa == "Institui algo."
+    assert norma.trechos[0].posicao == ["CAPÍTULO IV DO IMPOSTO SELETIVO"]
+
+
 def test_separa_cabecalho_ementa_e_posicao():
     norma = estruturar_paragrafos(
         [

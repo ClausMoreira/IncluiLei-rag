@@ -12,7 +12,9 @@
 #     navegador, em dados/originais/.
 # vigora_desde: primeiro dia em que a norma vale, quando ela é publicada antes disso.
 # valida_ate: último dia em que a norma produz efeitos, quando ela mesma define um prazo.
-# alertas: decisões que mudam a aplicação do texto, mas que não o alteram na página oficial.
+# alertas: decisões, instruções ou leis mais novas que mudam a leitura do texto, mas que não o alteram
+#     na página oficial. Com paragrafo, o alerta só vale para quem cita aquele parágrafo.
+#     Com parte, só vale naquela parte da norma, como o ANEXO.
 # correcoes: erros de digitação da fonte. Guardam o texto original, o motivo e onde conferimos.
 
 # ----------------------------------------------------------------------
@@ -64,6 +66,11 @@ assunto = "regras-gerais"
 url = "https://www.planalto.gov.br/ccivil_03/decreto/d3298.htm"
 fonte = "pagina-salva"
 
+[[norma.alertas]]
+artigos = ["4"]
+texto = "Esta lista é mais antiga que leis que ampliaram o conceito. Hoje a perda total da audição em um ouvido só também é deficiência (Lei nº 14.768/2023), assim como a visão monocular (Lei nº 14.126/2021) e o autismo (Lei nº 12.764/2012)."
+fonte = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14768.htm"
+
 [[norma]]
 tipo = "lei"
 numero = "14.126"
@@ -100,6 +107,15 @@ assunto = "regras-gerais"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15439.htm"
 fonte = "pagina-salva"
 vigora_desde = 2026-12-26
+
+[[norma]]
+tipo = "lei"
+numero = "15.492"
+data = 2026-09-02
+nome = "Direitos da pessoa com síndrome de Tourette"
+assunto = "regras-gerais"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15492.htm"
+fonte = "pagina-salva"
 
 
 # ----------------------------------------------------------------------
@@ -161,6 +177,12 @@ nome = "Regulamento do BPC"
 assunto = "beneficios"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6214.htm"
 fonte = "pagina-salva"
+
+[[norma.alertas]]
+artigos = ["4"]
+parte = "ANEXO"
+texto = "O Bolsa Família entra na conta da renda desde que o Decreto nº 12.534/2025 revogou a regra que deixava esse valor de fora. Se só ele fizer a renda passar do limite, o INSS refaz a conta sem esse valor, com duas condições: quem pede o BPC, ou o representante legal, é o responsável familiar do Bolsa Família e marcou no formulário a opção de sair do programa. A saída só acontece se o BPC for concedido."
+fonte = "https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao/instrucoes/INSTRUCAO_NORMATIVA_CONJUNTA_N__1__SNBA_SENARC_MDS_E_INSS.pdf"
 
 [[norma.alertas]]
 artigos = ["7"]
@@ -247,6 +269,18 @@ artigos = ["149", "150"]
 texto = "Em 03/08/2026, nas ADIs 7.779 e 7.790, o STF afastou a exigência de grau ou nível da deficiência e do autismo para a alíquota zero na compra de automóveis. A página do Planalto mantém o texto original, só com a indicação 'Vide ADI'."
 fonte = "https://www.stf.jus.br/arquivo/informativo/documento/informativo1224.htm"
 
+# O Imposto Seletivo só produz efeitos em 2027 (art. 40, III). Os outros capítulos não são do tema.
+[[norma]]
+tipo = "lei"
+numero = "15.588"
+data = 2026-12-15
+nome = "Alíquota zero do Imposto Seletivo na compra de automóveis"
+assunto = "impostos"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+fonte = "pagina-salva"
+vigora_desde = 2027-02-02
+artigos = ["20", "40"]
+
 
 # ----------------------------------------------------------------------
 # trabalho
@@ -260,6 +294,12 @@ assunto = "trabalho"
 url = "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm"
 conferida_em = 2026-12-16
 artigos = ["93"]
+
+[[norma.alertas]]
+artigos = ["93"]
+paragrafo = "§ 1º"
+texto = "O TST tem decidido que a empresa pode dispensar sem contratar substituto, se continuar cumprindo a cota. Em setembro de 2025, o tribunal levou essa dúvida ao Tema 312, para fixar uma tese que valha para todos os casos. Em 18/12/2026, não achamos notícia de que ele tenha sido julgado."
+fonte = "https://portal.trt3.jus.br/internet/jurisprudencia/incidentes-suscitados-irr-iac-arginc-tst/downloads/acordao-de-afetacao-tema-312.pdf"
 
 [[norma]]
 tipo = "lei"
@@ -335,6 +375,17 @@ assunto = "educacao-e-cultura"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12686.htm"
 fonte = "pagina-salva"
 
+# Entram só os artigos sobre meia-entrada, atendimento na bilheteria e alcance do decreto.
+[[norma]]
+tipo = "decreto"
+numero = "13.108"
+data = 2026-08-31
+nome = "Proteção de quem compra ingressos"
+assunto = "educacao-e-cultura"
+url = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13108.htm"
+fonte = "pagina-salva"
+artigos = ["1", "8", "9", "10", "11", "12", "24"]
+
 
 # ----------------------------------------------------------------------
 # atendimento-e-acessibilidade
@@ -365,3 +416,8 @@ nome = "Regulamento da prioridade e da acessibilidade"
 assunto = "atendimento-e-acessibilidade"
 url = "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/decreto/d5296.htm"
 fonte = "pagina-salva"
+
+[[norma.alertas]]
+artigos = ["5"]
+texto = "As categorias do § 1º são mais antigas que leis que ampliaram o conceito. Hoje a perda total da audição em um ouvido só também é deficiência (Lei nº 14.768/2023), assim como a visão monocular (Lei nº 14.126/2021) e o autismo (Lei nº 12.764/2012)."
+fonte = "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14768.htm"

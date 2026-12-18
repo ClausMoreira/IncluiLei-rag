@@ -2,7 +2,7 @@
 
 ## Lista de normas
 
-O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, com o link oficial de cada uma. São 31, divididas em oito assuntos.
+O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, com o link oficial de cada uma. São 34, divididas em oito assuntos.
 
 - Das normas muito longas, como a Constituição e o Regulamento da Previdência, entram só os artigos que tratam do tema.
 - Leis que só alteram outras ficam de fora, porque a mudança já aparece na norma alterada.
@@ -14,11 +14,11 @@ O arquivo [normas.toml](normas.toml) diz quais normas federais entram na base, c
 | [Portal de normas do Congresso](https://normas.leg.br), por artigo | 4 | Automático, com o histórico de cada artigo |
 | Portal de normas do Congresso, texto compilado | 10 | Automático, já sem o texto revogado |
 | Portal de normas do Congresso, texto original | 6 | Automático. São normas que nunca foram alteradas |
-| Página do Planalto | 7 | Salva pelo navegador |
+| Página do Planalto | 14 | Salva pelo navegador |
 
-Preferimos o portal do Congresso, que oferece os dados para programas. Só que ele não avisa quando um texto está atrasado. Por isso comparamos cada norma com a página do Planalto e anotamos a data em `conferida_em`. Sete estavam atrasadas: cinco decretos, a Lei 7.853/1989 e a Lei Brasileira de Inclusão. Essas vêm do Planalto, que tem o texto atual, mas não aceita acesso por programas.
+Preferimos o portal do Congresso, que oferece os dados para programas. Só que ele não avisa quando um texto está atrasado. Por isso comparamos cada norma com a página do Planalto e anotamos a data em `conferida_em`. Sete estavam atrasadas: cinco decretos, a Lei 7.853/1989 e a Lei Brasileira de Inclusão. Essas vêm do Planalto, que tem o texto atual, mas não aceita acesso por programas. As sete normas que entraram nas revisões das fichas também vêm de lá.
 
-### Como salvar as sete páginas
+### Como salvar as páginas
 
 1. Rode `uv run python -m incluilei.coletor`. No fim, ele mostra os links que faltam.
 2. Abra cada link no navegador e aperte `Ctrl+S`.
@@ -37,6 +37,14 @@ Conferimos as páginas em 16/12/2026 e encontramos três situações em que copi
 1. **Texto revogado na mesma página.** O Planalto mantém o texto antigo, riscado. Ele ocupa 56% da página da lei da meia-entrada e 49% da página da lei do IPI. Sem separar o que está riscado, o assistente poderia responder com uma regra que não existe mais.
 2. **Decisão do STF que não muda o texto.** Na Lei Complementar 214/2025, a página ainda traz a exigência de grau que o STF afastou, só com a indicação "Vide ADI". O mesmo acontece com as provas físicas em concursos, no Decreto 9.508/2018.
 3. **Prazo de validade.** A isenção de IPI da Lei 8.989/1995 produz efeitos até 31/12/2026.
+
+Desde 18/12/2026, registramos também outros três tipos de aviso em `alertas`:
+
+- **Definição antiga.** Os Decretos 3.298/1999 e 5.296/2004 ainda definem deficiência auditiva só como perda nos dois ouvidos. A Lei 14.768/2023 inclui a perda total em um ouvido.
+- **Entendimento do TST.** O § 1º do art. 93 da Lei 8.213/1991 exige contratar um substituto, mas o tribunal tem aceitado a dispensa quando a cota continua cumprida.
+- **Instrução do governo.** O INSS pode refazer a conta da renda do BPC sem o Bolsa Família, e isso não aparece no decreto.
+
+Um alerta pode valer só para um parágrafo (`paragrafo`) ou só para uma parte da norma (`parte`), como o anexo de um decreto.
 
 ## A base em OKF
 
@@ -70,7 +78,8 @@ Os rascunhos são escritos com apoio de IA, então o programa confere cada um:
 
 - **Toda regra tem prova.** Ela traz um trecho copiado da norma. O programa procura esse trecho e monta a citação com artigo, parágrafo e inciso.
 - **Todo número precisa estar na lei.** Um prazo, uma idade ou uma porcentagem que não aparece no trecho derruba a ficha.
-- **Decisão do STF não pode ser esquecida.** Se um artigo citado tem decisão registrada, a ficha precisa citar a decisão.
+- **Decisão e alerta não podem ser esquecidos.** Se um artigo citado tem decisão do STF ou alerta, a ficha precisa citar.
+- **A data de início não pode faltar.** Se a norma começa a valer depois de publicada, a ficha precisa dizer quando.
 - **A ficha diz o que não responde**, para o assistente não completar com invenção.
 
 O programa garante que o trecho existe. Só uma pessoa garante que a frase simples diz a mesma coisa que ele. Por isso, a ficha nasce como `draft` e só entra na busca depois da revisão:

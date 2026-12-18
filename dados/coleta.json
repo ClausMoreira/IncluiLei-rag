@@ -1,5 +1,5 @@
 {
-  "ultima_completa": "2026-12-16T23:40:12-03:00",
+  "ultima_completa": "2026-12-18T20:35:55-03:00",
   "normas": {
     "constituicao-1988": {
       "citacao": "Constituição Federal",
@@ -248,6 +248,30 @@
       "arquivo": "decreto-12686-2025.html",
       "obtido_em": "2026-12-16T23:39:12-03:00",
       "sha256": "15c9c6c1dc30b501541649f416d548922d092497740c4a9caf484d027f854d42"
+    },
+    "lei-15492-2026": {
+      "citacao": "Lei nº 15.492/2026",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15492.htm",
+      "arquivo": "lei-15492-2026.html",
+      "obtido_em": "2026-12-18T20:34:14-03:00",
+      "sha256": "efa058d4cf3e055ef709202fdeb4523e57ab37684e93bc0ff21a0d889eadb037"
+    },
+    "lei-15588-2026": {
+      "citacao": "Lei nº 15.588/2026",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm",
+      "arquivo": "lei-15588-2026.html",
+      "obtido_em": "2026-12-18T20:34:22-03:00",
+      "sha256": "5940b88c74ea7d5e68f3b71f68582aa01346eab6f6d6f697a01449870bd58830"
+    },
+    "decreto-13108-2026": {
+      "citacao": "Decreto nº 13.108/2026",
+      "origem": "Planalto, página salva",
+      "endereco": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13108.htm",
+      "arquivo": "decreto-13108-2026.html",
+      "obtido_em": "2026-12-18T20:34:29-03:00",
+      "sha256": "f5316b69afa4500a0ff55092d2c0bd8973cf98fdf91e509d86f8c36666cb7903"
     }
   }
 }

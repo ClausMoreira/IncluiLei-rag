@@ -44,23 +44,34 @@ sources:
   resource: /normas/lei-15439-2026.md
   title: Lei nº 15.439/2026, art. 10
 - id: f13
-  resource: /normas/lei-13146-2015.md
-  title: Lei nº 13.146/2015, art. 2º-A, § 1º
+  resource: /normas/lei-15492-2026.md
+  title: Lei nº 15.492/2026, art. 1º, § 2º
 - id: f14
   resource: /normas/lei-13146-2015.md
-  title: Lei nº 13.146/2015, art. 2º-A, § 2º
+  title: Lei nº 13.146/2015, art. 2º-A, § 1º
 - id: f15
   resource: /normas/lei-13146-2015.md
-  title: Lei nº 13.146/2015, art. 88
+  title: Lei nº 13.146/2015, art. 2º-A, § 2º
 - id: f16
   resource: /normas/lei-13146-2015.md
   title: Lei nº 13.146/2015, art. 88
+- id: f17
+  resource: /normas/lei-13146-2015.md
+  title: Lei nº 13.146/2015, art. 88
+- id: f18
+  resource: /normas/lei-13146-2015.md
+  title: Lei nº 13.146/2015, art. 88, § 2º
+- id: f19
+  resource: /normas/lei-13146-2015.md
+  title: Lei nº 13.146/2015, art. 88, § 2º
 generated:
   by: claude/opus-5.5
-  at: '2026-12-16T23:40:36-03:00'
+  at: '2026-12-18T20:36:24-03:00'
 verified:
 - by: human:ClausMoreira
   at: '2026-12-16T23:47:37-03:00'
+- by: human:ClausMoreira
+  at: '2026-12-18T20:40:25-03:00'
 x-incluilei-perguntas:
 - O que a lei considera deficiência?
 - Autismo é deficiência?
@@ -68,6 +79,7 @@ x-incluilei-perguntas:
 - Surdez em um ouvido só é deficiência?
 - Fibromialgia é deficiência?
 - Diabetes tipo 1 é deficiência?
+- Síndrome de Tourette é deficiência?
 - O cordão de girassol é obrigatório?
 ---
 
@@ -83,6 +95,7 @@ O que a lei entende por deficiência, como é a avaliação e quais condições 
 - Surdez em um ouvido só é deficiência?
 - Fibromialgia é deficiência?
 - Diabetes tipo 1 é deficiência?
+- Síndrome de Tourette é deficiência?
 - O cordão de girassol é obrigatório?
 
 ## Regras
@@ -92,10 +105,11 @@ O que a lei entende por deficiência, como é a avaliação e quais condições 
 - A pessoa com autismo é considerada pessoa com deficiência para todos os efeitos legais. [^f5]
 - A visão monocular, que é enxergar com um olho só, é classificada como deficiência sensorial do tipo visual. [^f6]
 - A deficiência auditiva inclui a perda total em um ouvido e a perda parcial ou total nos dois. O valor de referência da lei é uma média de 41 dB ou mais no exame de audiometria. [^f7][^f8]
-- Ter fibromialgia, fadiga crônica ou síndrome complexa de dor regional não torna a pessoa, automaticamente, pessoa com deficiência. Ela pode ser equiparada depois de uma avaliação biopsicossocial feita por profissionais de áreas diferentes. [^f9][^f10]
-- Ter diabetes tipo 1 também não basta. A pessoa só é enquadrada como pessoa com deficiência se atender aos critérios do Estatuto da Pessoa com Deficiência. A lei que diz isso só passa a valer 180 dias depois de publicada. [^f11][^f12]
-- O cordão de girassol identifica pessoas com deficiências ocultas. O uso é opcional, e quem não usa não perde direitos. Ele não substitui um documento que comprove a deficiência, se for pedido. [^f13][^f14]
-- Discriminar alguém por causa da deficiência é crime, com pena de 1 a 3 anos de reclusão e multa. [^f15][^f16]
+- Ter fibromialgia, fadiga crônica, síndrome complexa de dor regional ou outra doença correlata não torna a pessoa, automaticamente, pessoa com deficiência. Ela pode ser equiparada depois de uma avaliação biopsicossocial feita por profissionais de áreas diferentes. [^f9][^f10]
+- Ter diabetes tipo 1 também não basta. A pessoa só é enquadrada como pessoa com deficiência se atender aos critérios do Estatuto da Pessoa com Deficiência. A lei que diz isso vale a partir de 26/12/2026. [^f11][^f12]
+- A pessoa com síndrome de Tourette é considerada pessoa com deficiência quando os sintomas comprometem de forma significativa a funcionalidade e a participação social dela. Isso é verificado em uma avaliação biopsicossocial. [^f13]
+- O cordão de girassol identifica pessoas com deficiências ocultas. O uso é opcional, e quem não usa não perde direitos. Ele não substitui um documento que comprove a deficiência, se for pedido. [^f14][^f15]
+- Discriminar alguém por causa da deficiência é crime, com pena de 1 a 3 anos de reclusão e multa. Se for por meio de comunicação social ou de qualquer tipo de publicação, a pena é de 2 a 5 anos de reclusão e multa. [^f16][^f17][^f18][^f19]
 
 ## O que esta ficha não responde
 
@@ -116,7 +130,10 @@ O que a lei entende por deficiência, como é a avaliação e quais condições 
 [^f10]: [Lei nº 14.705/2023, art. 1º-C](../normas/lei-14705-2023.md): "à pessoa com deficiência fica condicionada à realização de avaliação biopsicossocial por equipe multiprofissional e interdisciplinar"
 [^f11]: [Lei nº 15.439/2026, art. 2º](../normas/lei-15439-2026.md): "O enquadramento da pessoa com diabetes mellitus tipo 1 como pessoa com deficiência, para quaisquer fins, é condicionado ao atendimento dos critérios estabelecidos na Lei nº 13.146"
 [^f12]: [Lei nº 15.439/2026, art. 10](../normas/lei-15439-2026.md): "180 (cento e oitenta) dias de sua publicação oficial"
-[^f13]: [Lei nº 13.146/2015, art. 2º-A, § 1º](../normas/lei-13146-2015.md): "é opcional, e sua ausência não prejudica o exercício de direitos e garantias previstos em lei"
-[^f14]: [Lei nº 13.146/2015, art. 2º-A, § 2º](../normas/lei-13146-2015.md): "não dispensa a apresentação de documento comprobatório da deficiência, caso seja solicitado"
-[^f15]: [Lei nº 13.146/2015, art. 88](../normas/lei-13146-2015.md): "Praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência"
-[^f16]: [Lei nº 13.146/2015, art. 88](../normas/lei-13146-2015.md): "Pena - reclusão, de 1 (um) a 3 (três) anos, e multa."
+[^f13]: [Lei nº 15.492/2026, art. 1º, § 2º](../normas/lei-15492-2026.md): "deverá ser considerada pessoa com deficiência, para todos os efeitos legais, quando os sintomas comprometerem significativamente sua funcionalidade e participação social, conforme avaliação biopsicossocial"
+[^f14]: [Lei nº 13.146/2015, art. 2º-A, § 1º](../normas/lei-13146-2015.md): "é opcional, e sua ausência não prejudica o exercício de direitos e garantias previstos em lei"
+[^f15]: [Lei nº 13.146/2015, art. 2º-A, § 2º](../normas/lei-13146-2015.md): "não dispensa a apresentação de documento comprobatório da deficiência, caso seja solicitado"
+[^f16]: [Lei nº 13.146/2015, art. 88](../normas/lei-13146-2015.md): "Praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência"
+[^f17]: [Lei nº 13.146/2015, art. 88](../normas/lei-13146-2015.md): "Pena - reclusão, de 1 (um) a 3 (três) anos, e multa."
+[^f18]: [Lei nº 13.146/2015, art. 88, § 2º](../normas/lei-13146-2015.md): "cometido por intermédio de meios de comunicação social ou de publicação de qualquer natureza"
+[^f19]: [Lei nº 13.146/2015, art. 88, § 2º](../normas/lei-13146-2015.md): "Pena - reclusão, de 2 (dois) a 5 (cinco) anos, e multa."

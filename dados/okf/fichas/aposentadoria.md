@@ -45,10 +45,12 @@ sources:
   title: Lei Complementar nº 142/2013, art. 9º, inciso V
 generated:
   by: claude/opus-5.5
-  at: '2026-12-16T23:40:36-03:00'
+  at: '2026-12-18T20:36:24-03:00'
 verified:
 - by: human:ClausMoreira
   at: '2026-12-16T23:47:38-03:00'
+- by: human:ClausMoreira
+  at: '2026-12-18T20:40:26-03:00'
 x-incluilei-perguntas:
 - Com quantos anos a pessoa com deficiência se aposenta?
 - Quantos anos de contribuição são necessários?
@@ -84,6 +86,7 @@ Tempo de contribuição, idade e cálculo da aposentadoria da pessoa com defici�
 - Aposentadoria de servidores públicos, que têm regime próprio.
 - A conta para um caso específico. As tabelas de conversão estão nos arts. 70-E e 70-F do Decreto nº 3.048/1999.
 - Qual é o grau da deficiência de alguém, que só a perícia define.
+- Como se calcula o salário de benefício, que é a base do valor. Ele não é o salário que a pessoa recebe hoje.
 
 ## Trechos da lei
 

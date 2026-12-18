@@ -84,3 +84,19 @@ def test_lista_real_avisa_sobre_o_ipi_e_o_stf():
     assert normas["lei-complementar-214-2025"].alertas[0].artigos == ["149", "150"]
     assert normas["decreto-9508-2018"].alertas[0].artigos == ["3", "4"]
     assert [a.artigos for a in normas["lei-8112-1990"].alertas] == [["5"], ["98"]]
+
+
+def test_lista_real_avisa_sobre_o_que_a_quarta_revisao_achou():
+    normas = {norma.id: norma for norma in carregar_normas()}
+    assert normas["lei-15588-2026"].vigora_desde == date(2027, 2, 2)
+    assert normas["lei-8213-1991"].alertas[0].paragrafo == "§ 1º"
+    assert [a.parte for a in normas["decreto-6214-2007"].alertas] == ["ANEXO", ""]
+    for antigo in ("decreto-3298-1999", "decreto-5296-2004"):
+        assert "14.768/2023" in normas[antigo].alertas[0].texto
+
+
+def test_paragrafo_do_alerta_segue_o_jeito_da_lei():
+    alerta = {"artigos": ["93"], "texto": "Aviso.", "fonte": "https://www.tst.jus.br/"}
+    Norma(**LBI, alertas=[alerta | {"paragrafo": "§ 1º"}])
+    with pytest.raises(ValidationError):
+        Norma(**LBI, alertas=[alerta | {"paragrafo": "par. 1"}])

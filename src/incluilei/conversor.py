@@ -28,7 +28,7 @@ from incluilei.estrutura import (
     estruturar_paragrafos,
 )
 from incluilei.leitura import decodificar, ler_paragrafos
-from incluilei.normas import VALIDADE_DA_CONFERENCIA, Norma, carregar_normas
+from incluilei.normas import VALIDADE_DA_CONFERENCIA, Alerta, Norma, carregar_normas
 from incluilei.okf import PASTA_OKF, escrever_indice, foi_revisado, gravar, ler_arquivo, mostrar
 
 # ---------- Texto ----------
@@ -47,6 +47,7 @@ def ler_norma(norma: Norma, arquivo: Path) -> TextoDaNorma:
         if encontrados != norma.artigos:
             raise ErroDeEstrutura(f"esperávamos os arts. {norma.artigos}, e vieram {encontrados}")
     conferir_sequencia(texto.trechos, inteira=not norma.artigos)
+    conferir_alertas(norma, texto.trechos)
     corrigir(norma, texto)
     return texto
 
@@ -97,11 +98,31 @@ def escrever_corpo(norma: Norma, texto: TextoDaNorma) -> str:
         blocos += [f"### {trecho.titulo}", *trecho.paragrafos]
         blocos += [f"> **Decisão registrada pelo Congresso.** {d}" for d in trecho.decisoes]
         blocos += [
-            f"> **Alerta do IncluiLei.** {alerta.texto} [Fonte]({alerta.fonte})"
+            f"> **Alerta do IncluiLei{sobre(alerta)}.** {alerta.texto} [Fonte]({alerta.fonte})"
             for alerta in norma.alertas
-            if trecho.artigo in alerta.artigos
+            if alcanca(alerta, trecho)
         ]
     return "\n\n".join(bloco for bloco in blocos if bloco) + "\n"
+
+
+def alcanca(alerta: Alerta, trecho: Trecho) -> bool:
+    """Um decreto com anexo pode ter dois artigos 4. O alerta diz de qual deles está falando."""
+    na_parte = " > ".join(trecho.posicao).startswith(alerta.parte)
+    return trecho.artigo in alerta.artigos and na_parte
+
+
+def conferir_alertas(norma: Norma, trechos: list[Trecho]) -> None:
+    """Um alerta que não aparece em nenhum artigo, ou aparece em dois, não protege ninguém."""
+    for alerta in norma.alertas:
+        achados = [trecho.artigo for trecho in trechos if alcanca(alerta, trecho)]
+        if sorted(achados) != sorted(alerta.artigos):
+            raise ErroDeEstrutura(
+                f"o alerta dos arts. {', '.join(alerta.artigos)} foi parar em {achados}"
+            )
+
+
+def sobre(alerta: Alerta) -> str:
+    return f", sobre o {alerta.paragrafo}" if alerta.paragrafo else ""
 
 
 # ---------- Cabeçalho ----------

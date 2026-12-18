@@ -19,7 +19,10 @@ DIVISOES_DA_FICHA = {"parte", "livro", "titulo", "capitulo", "secao", "subsecao"
 # Textos que vêm junto com a norma e recomeçam a numeração dos artigos.
 PARTE = re.compile(r"^(ANEXO|CONVENÇÃO SOBRE|PROTOCOLO FACULTATIVO|REGULAMENTO D[AOE])\b")
 ASSINATURA = re.compile(r"^((Brasília|Senado Federal|Congresso Nacional), |EM FÉ DO QUE)")
-LINKS_DO_TOPO = re.compile(r"^\(?(Mensagem de [Vv]eto|Vigência|Texto compilado|Regulamento$|Vide)")
+PRODUCAO_DE_EFEITOS = re.compile(r"^\(?Produção de efeitos?\)?$")  # link da página, não é texto
+LINKS_DO_TOPO = re.compile(
+    r"^\(?(Mensagem de [Vv]eto|Vigência|Texto compilado|Regulamento$|Vide|Produção de efeitos?$)"
+)
 
 
 class ErroDeEstrutura(Exception):
@@ -138,7 +141,8 @@ class _Montador:
 
     def nomear(self, linha: str) -> None:
         """O nome de um capítulo vem na linha de baixo, às vezes em mais de uma."""
-        if linha.startswith("("):  # nota de alteração do capítulo
+        # Nota de alteração do capítulo ou link para o artigo que diz quando ele começa a valer.
+        if linha.startswith("(") or PRODUCAO_DE_EFEITOS.match(linha):
             self.norma.fora.append(linha)
         elif self.nomeando == -1 and self.parte.startswith("ANEXO"):
             self.parte += f" {linha}"

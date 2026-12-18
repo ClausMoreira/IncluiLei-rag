@@ -113,17 +113,31 @@ sources:
   resource: /normas/lei-complementar-214-2025.md
   title: Lei Complementar nº 214/2025, art. 151, inciso III
 - id: f36
+  resource: /normas/lei-15588-2026.md
+  title: Lei nº 15.588/2026, art. 40, inciso III
+- id: f37
+  resource: /normas/lei-15588-2026.md
+  title: Lei nº 15.588/2026, art. 20, inciso I
+- id: f38
   resource: /normas/lei-complementar-214-2025.md
   title: Lei Complementar nº 214/2025, art. 420
-- id: f37
+- id: f39
   resource: /normas/lei-complementar-214-2025.md
   title: Lei Complementar nº 214/2025, art. 420, § 1º
+- id: f40
+  resource: /normas/lei-8989-1995.md
+  title: Lei nº 8.989/1995, art. 5º
+- id: f41
+  resource: /normas/lei-complementar-214-2025.md
+  title: Lei Complementar nº 214/2025, art. 154
 generated:
   by: claude/opus-5.5
-  at: '2026-12-16T23:40:37-03:00'
+  at: '2026-12-18T20:36:25-03:00'
 verified:
 - by: human:ClausMoreira
   at: '2026-12-16T23:47:38-03:00'
+- by: human:ClausMoreira
+  at: '2026-12-18T20:40:26-03:00'
 x-incluilei-perguntas:
 - Pessoa com deficiência paga IPI no carro?
 - Quem tem autismo leve tem direito ao desconto?
@@ -163,12 +177,13 @@ Isenção de IPI e de IOF e alíquota zero de IBS, CBS e Imposto Seletivo na com
 - IBS e CBS: o benefício pode ser usado de novo depois de 3 anos, ou a qualquer tempo se o carro for roubado, furtado ou tiver perda total. [^f29][^f30]
 - IBS e CBS: quem vender o carro antes desse prazo de 3 anos para alguém sem o mesmo direito paga os tributos que foram dispensados. [^f31][^f32]
 - IBS e CBS: a deficiência ou o autismo é comprovado com laudo do serviço público de saúde, de serviço privado que integre o SUS, do Detran ou de clínica credenciada por ele. [^f33][^f34][^f35]
-- Imposto Seletivo: a alíquota é zero para quem tiver o direito ao benefício do IBS e da CBS reconhecido pela Receita Federal. Para a pessoa com deficiência ou com autismo, o carro pode custar até R$ 200.000,00. [^f36][^f37]
+- Imposto Seletivo: as alíquotas para carros valem a partir de 02/02/2027. A alíquota é zero para quem tiver o direito ao benefício do IBS e da CBS reconhecido pela Receita Federal. Para a pessoa com deficiência ou com autismo, o carro pode custar até R$ 200.000,00. [^f36][^f37][^f38][^f39]
+- IPI, IBS e CBS: os acessórios opcionais que não são equipamentos originais do carro pagam imposto normalmente. [^f40][^f41]
 
 ## O que esta ficha não responde
 
 - ICMS e IPVA, que são estaduais.
-- O IPI dos carros a partir de 2027 e a data em que o IBS, a CBS e o Imposto Seletivo são cobrados em cada etapa da reforma tributária.
+- O IPI dos carros a partir de 2027 e a data em que o IBS e a CBS são cobrados em cada etapa da reforma tributária.
 - Se uma pessoa específica vai conseguir a isenção.
 
 ## Trechos da lei
@@ -208,5 +223,9 @@ Isenção de IPI e de IOF e alíquota zero de IBS, CBS e Imposto Seletivo na com
 [^f33]: [Lei Complementar nº 214/2025, art. 151, inciso I](../normas/lei-complementar-214-2025.md): "Para fins de concessão das reduções de alíquotas de que trata esta Seção, a comprovação da deficiência e da condição de pessoa com transtorno do espectro autista será realizada por meio de laudo de avaliação emitido: (...) por fornecedor de serviço público de saúde"
 [^f34]: [Lei Complementar nº 214/2025, art. 151, inciso II](../normas/lei-complementar-214-2025.md): "Para fins de concessão das reduções de alíquotas de que trata esta Seção, a comprovação da deficiência e da condição de pessoa com transtorno do espectro autista será realizada por meio de laudo de avaliação emitido: (...) por fornecedor de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde (SUS)"
 [^f35]: [Lei Complementar nº 214/2025, art. 151, inciso III](../normas/lei-complementar-214-2025.md): "Para fins de concessão das reduções de alíquotas de que trata esta Seção, a comprovação da deficiência e da condição de pessoa com transtorno do espectro autista será realizada por meio de laudo de avaliação emitido: (...) pelo Departamento de Trânsito (Detran) ou por suas clínicas credenciadas"
-[^f36]: [Lei Complementar nº 214/2025, art. 420](../normas/lei-complementar-214-2025.md): "A alíquota do Imposto Seletivo fica reduzida a zero para veículos que sejam destinados a adquirentes cujo direito ao benefício do regime diferenciado de que trata o art. 149 desta Lei Complementar haja sido reconhecido pela RFB"
-[^f37]: [Lei Complementar nº 214/2025, art. 420, § 1º](../normas/lei-complementar-214-2025.md): "alcança veículo cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções, não seja superior a R$ 200.000,00 (duzentos mil reais)"
+[^f36]: [Lei nº 15.588/2026, art. 40, inciso III](../normas/lei-15588-2026.md): "Esta lei entra em vigor na data de sua publicação e produzirá efeitos: (...) a partir de 2 de fevereiro de 2027, quanto ao disposto no Capítulo IV"
+[^f37]: [Lei nº 15.588/2026, art. 20, inciso I](../normas/lei-15588-2026.md): "As alíquotas do IS ficam reduzidas a zero nas seguintes hipóteses: (...) veículos adquiridos por Pessoas com Deficiência ou com Transtorno do Espectro Autista"
+[^f38]: [Lei Complementar nº 214/2025, art. 420](../normas/lei-complementar-214-2025.md): "A alíquota do Imposto Seletivo fica reduzida a zero para veículos que sejam destinados a adquirentes cujo direito ao benefício do regime diferenciado de que trata o art. 149 desta Lei Complementar haja sido reconhecido pela RFB"
+[^f39]: [Lei Complementar nº 214/2025, art. 420, § 1º](../normas/lei-complementar-214-2025.md): "alcança veículo cujo preço de venda ao consumidor, incluídos os tributos incidentes caso não houvesse as reduções, não seja superior a R$ 200.000,00 (duzentos mil reais)"
+[^f40]: [Lei nº 8.989/1995, art. 5º](../normas/lei-8989-1995.md): "O imposto incidirá normalmente sobre quaisquer acessórios opcionais que não sejam equipamentos originais do veículo adquirido."
+[^f41]: [Lei Complementar nº 214/2025, art. 154](../normas/lei-complementar-214-2025.md): "Os tributos incidirão normalmente sobre quaisquer acessórios opcionais que não sejam equipamentos originais do automóvel adquirido."

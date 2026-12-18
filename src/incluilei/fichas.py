@@ -11,7 +11,9 @@ import argparse
 import re
 import sys
 import tomllib
+from collections.abc import Iterable
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -23,7 +25,9 @@ from incluilei.okf import PASTA_OKF, escrever_indice, foi_revisado, gravar, ler_
 
 ARQUIVO_FICHAS = PASTA_DADOS / "fichas.toml"
 DECISAO = "decisão do STF"
-RESUMO_DE_DECISAO = "nosso resumo da decisão do STF"  # o alerta é nosso, não é texto oficial
+ALERTA = "alerta do IncluiLei"  # o alerta é escrito por nós, não é texto oficial
+# Um alerta pode valer só para um parágrafo: "> **Alerta do IncluiLei, sobre o § 1º.** ..."
+SOBRE_PARAGRAFO = re.compile(r"^> \*\*Alerta do IncluiLei, sobre o (§ \d+º?)\.")
 AUTOR = "claude/opus-5.5"  # quem escreveu os rascunhos
 
 NUMEROS_POR_EXTENSO = {
@@ -104,7 +108,7 @@ def artigos_da_norma(corpo: str, artigo: str) -> list[tuple[str, list[str]]]:
 def descrever_local(paragrafos: list[str], posicao: int) -> str:
     """Diz em que parágrafo, inciso e alínea está o texto, como '§ 2º, inciso I, alínea b'."""
     if paragrafos[posicao].startswith("> **Alerta"):
-        return RESUMO_DE_DECISAO
+        return ALERTA
     if paragrafos[posicao].startswith("> **"):
         return DECISAO
     paragrafo = inciso = alinea = ""
@@ -161,7 +165,7 @@ def localizar(prova: Prova, pasta: Path) -> Citacao:
         artigo=prova.artigo,
         local=", ".join(parte for parte in partes if parte),
         trecho=prova.trecho,
-        e_decisao=local in (DECISAO, RESUMO_DE_DECISAO),
+        e_decisao=local in (DECISAO, ALERTA),
         contexto=abertura(paragrafos, posicao),
     )
 
@@ -180,9 +184,13 @@ def numeros(texto: str) -> set[str]:
     return algarismos | por_extenso
 
 
-def conferir_numeros(regra: Regra) -> None:
-    """Prazo, idade ou porcentagem que não está na lei é o erro mais grave de uma ficha."""
+def conferir_numeros(regra: Regra, vigencias: Iterable[str] = ()) -> None:
+    """Prazo, idade ou porcentagem que não está na lei é o erro mais grave de uma ficha.
+
+    A data em que a norma começa a valer também conta como prova, porque vem do cabeçalho dela.
+    """
     na_lei = numeros(" ".join(prova.trecho for prova in regra.provas))
+    na_lei |= {numero for data in vigencias for numero in data.split("/")}
     algarismos = {n.strip(".,").removesuffix(",00") for n in re.findall(r"\d[\d.,]*", regra.texto)}
     if sem_prova := algarismos - na_lei:
         raise ErroNaFicha(
@@ -190,18 +198,41 @@ def conferir_numeros(regra: Regra) -> None:
         )
 
 
-def conferir_decisoes(citacoes: list[Citacao], pasta: Path) -> None:
-    """Se um artigo citado tem decisão do STF, a ficha precisa citar essa decisão também.
+def vigencia(cabecalho: dict) -> str:
+    """Devolve a data em que a norma começa a valer, se ela foi publicada antes disso."""
+    data = cabecalho.get("x-incluilei-vigora-desde")
+    return f"{date.fromisoformat(data):%d/%m/%Y}" if data else ""
 
-    Uma norma pode ter mais de uma decisão, então conferimos artigo por artigo.
+
+def conferir_vigencias(ficha: Ficha, normas: dict[str, dict]) -> None:
+    """Se a norma começa a valer depois de publicada, a ficha precisa dizer a data."""
+    for norma, cabecalho in normas.items():
+        data = vigencia(cabecalho)
+        textos = [r.texto for r in ficha.regra if any(p.norma == norma for p in r.provas)]
+        if data and not any(data in texto for texto in textos):
+            raise ErroNaFicha(
+                f"falta dizer que a {cabecalho['x-incluilei-citacao']} vale a partir de {data}"
+            )
+
+
+def alcanca(aviso: str, citacao: Citacao) -> bool:
+    """Um alerta sobre o § 1º não interessa a quem cita só o começo do artigo."""
+    achado = SOBRE_PARAGRAFO.match(aviso)
+    return achado is None or achado[1] in citacao.local.split(", ")
+
+
+def conferir_decisoes(citacoes: list[Citacao], pasta: Path) -> None:
+    """Se um artigo citado tem decisão do STF ou alerta, a ficha precisa citar isso também.
+
+    Uma norma pode ter mais de um aviso, então conferimos artigo por artigo.
     """
     for citacao in citacoes:
         citadas = [c.trecho for c in citacoes if c.e_decisao and c.norma == citacao.norma]
         corpo = ler_arquivo(pasta / f"{citacao.norma}.md")[1]
         for _, paragrafos in artigos_da_norma(corpo, citacao.artigo):
-            decisoes = [p for p in paragrafos if p.startswith("> **")]
+            decisoes = [p for p in paragrafos if p.startswith("> **") and alcanca(p, citacao)]
             if decisoes and not any(trecho in d for trecho in citadas for d in decisoes):
-                raise ErroNaFicha(f"falta citar a decisão do STF sobre {citacao.local}")
+                raise ErroNaFicha(f"falta citar a decisão do STF ou o alerta sobre {citacao.local}")
 
 
 # ---------- Montagem ----------
@@ -211,15 +242,17 @@ def montar(ficha: Ficha, pasta: Path) -> tuple[dict, str]:
     """Devolve o cabeçalho e o corpo da ficha, com uma nota de rodapé para cada prova."""
     citacoes: list[Citacao] = []
     regras = []
+    normas: dict[str, dict] = {}
     for regra in ficha.regra:
-        conferir_numeros(regra)
         novas = [localizar(prova, pasta) for prova in regra.provas]
         marcas = [f"[^f{len(citacoes) + n}]" for n in range(1, len(novas) + 1)]
         regras.append(f"- {regra.texto} {''.join(marcas)}")
         citacoes += novas
+        normas |= {c.norma: ler_arquivo(pasta / f"{c.norma}.md")[0] for c in novas}
+        conferir_numeros(regra, [vigencia(normas[c.norma]) for c in novas])
     conferir_decisoes(citacoes, pasta)
+    conferir_vigencias(ficha, normas)
 
-    normas = {c.norma: ler_arquivo(pasta / f"{c.norma}.md")[0] for c in citacoes}
     cabecalho = {
         "type": "Ficha",
         "title": ficha.titulo,

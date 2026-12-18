@@ -86,7 +86,7 @@ def ficha(*regras: Regra) -> Ficha:
         ("2-A", "sem desconto algum", "art. 2º-A, § 1º, inciso I"),
         ("2-A", "Nada mais se exige", "art. 2º-A, parágrafo único"),
         ("2-A", "O STF afastou o limite", "art. 2º-A, decisão do STF"),
-        ("2-A", "não há mais limite", "art. 2º-A, nosso resumo da decisão do STF"),
+        ("2-A", "não há mais limite", "art. 2º-A, alerta do IncluiLei"),
         ("2", "O anexo também tem um artigo dois", "anexo, art. 2º"),
     ],
 )
@@ -151,6 +151,37 @@ def test_decisao_de_um_artigo_nao_serve_para_outro(tmp_path):
         montar(ficha(Regra(texto="Vale.", provas=provas)), tmp_path)
     provas.append(Prova(norma="lei-1", artigo="2", trecho="Decisão dois."))
     montar(ficha(Regra(texto="Vale.", provas=provas)), tmp_path)
+
+
+def test_alerta_de_um_paragrafo_so_obriga_quem_cita_o_paragrafo(tmp_path):
+    corpo = "# Lei\n\n### Art. 93\n\nA cota vale para todos.\n\n§ 1º A dispensa tem regra.\n\n"
+    corpo += "§ 10. Outro assunto aqui.\n\n"
+    corpo += "> **Alerta do IncluiLei, sobre o § 1º.** O TST decidiu assim.\n"
+    cabecalho = {"x-incluilei-citacao": "Lei nº 1/2020", "stale_after": "2027-01-01"}
+    (tmp_path / "lei-1.md").write_text(montar_arquivo(cabecalho, corpo), encoding="utf-8")
+
+    def com(*trechos):
+        provas = [Prova(norma="lei-1", artigo="93", trecho=trecho) for trecho in trechos]
+        return montar(ficha(Regra(texto="Vale.", provas=provas)), tmp_path)
+
+    com("A cota vale para todos")
+    com("Outro assunto aqui")
+    with pytest.raises(ErroNaFicha, match="alerta sobre Lei nº 1/2020, art. 93, § 1º"):
+        com("A dispensa tem regra")
+    com("A dispensa tem regra", "O TST decidiu assim")
+
+
+def test_ficha_precisa_dizer_quando_a_norma_comeca_a_valer(tmp_path):
+    cabecalho = {"x-incluilei-citacao": "Lei nº 1/2020", "stale_after": "2027-01-01"}
+    cabecalho["x-incluilei-vigora-desde"] = "2026-12-26"
+    corpo = "# Lei\n\n### Art. 1º\n\nTodos têm direito.\n"
+    (tmp_path / "lei-1.md").write_text(montar_arquivo(cabecalho, corpo), encoding="utf-8")
+    provas = [Prova(norma="lei-1", artigo="1", trecho="Todos têm direito")]
+    with pytest.raises(ErroNaFicha, match="26/12/2026"):
+        montar(ficha(Regra(texto="Todos têm direito.", provas=provas)), tmp_path)
+    montar(ficha(Regra(texto="Vale a partir de 26/12/2026.", provas=provas)), tmp_path)
+    with pytest.raises(ErroNaFicha, match="número sem prova"):
+        montar(ficha(Regra(texto="Vale a partir de 27/12/2026.", provas=provas)), tmp_path)
 
 
 def test_mudar_o_texto_da_ficha_derruba_a_revisao(normas, tmp_path):

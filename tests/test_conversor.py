@@ -96,6 +96,26 @@ def test_alerta_entra_no_artigo_certo(rodar):
     assert "> **Alerta do IncluiLei.** O STF decidiu." in artigo_2
 
 
+def test_alerta_diz_a_parte_e_o_paragrafo(rodar):
+    pagina = PAGINA + "<p>Brasília, 29 de junho de 1994</p><p>ANEXO</p><p>REGULAMENTO</p>"
+    pagina += "<p>Art. 1º Do anexo.</p><p>Art. 2º Do anexo também.</p>"
+    alerta = {"artigos": ["2"], "texto": "O TST decidiu.", "fonte": "https://www.tst.jus.br/"}
+    campos = NORMA.model_dump(exclude={"alertas"})
+    with pytest.raises(ErroDeEstrutura, match="foi parar em"):  # há dois artigos 2
+        rodar(pagina, Norma(**campos, alertas=[alerta]))
+    alerta |= {"parte": "ANEXO", "paragrafo": "§ 1º"}
+    corpo = rodar(pagina, Norma(**campos, alertas=[alerta]))[2]
+    assert corpo.count("> **Alerta do IncluiLei, sobre o § 1º.** O TST decidiu.") == 1
+    assert "O TST" in corpo.split("## ANEXO")[1]
+
+
+def test_alerta_sem_artigo_e_recusado(rodar):
+    alerta = {"artigos": ["9"], "texto": "Sumiu.", "fonte": "https://portal.stf.jus.br/"}
+    norma = Norma(**NORMA.model_dump(exclude={"alertas"}), alertas=[alerta])
+    with pytest.raises(ErroDeEstrutura, match="foi parar em"):
+        rodar(norma=norma)
+
+
 def test_correcao_fica_registrada_e_avisa_quando_nao_serve_mais(rodar):
     correcao = {
         "artigo": "2",

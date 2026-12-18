@@ -189,3 +189,39 @@ Registramos aqui o que deu errado, o que nos surpreendeu e o que mudamos por cau
 - **O que aconteceu:** o programa exigia a decisão do STF por norma. Se a ficha citasse uma decisão sobre um artigo, ele não percebia que faltava a de outro artigo da mesma lei.
 - **O que mudamos:** a conferência agora é feita artigo por artigo.
 - **O que levamos:** uma verificação ampla demais passa a impressão de segurança sem dar segurança.
+
+### A quarta revisão achou erro em uma ficha que tínhamos dado como certa
+
+- **O que aconteceu:** antes de dividir os textos, revisamos as fichas mais uma vez. Cinco regras podiam levar a uma resposta errada. A ficha do trabalho em empresas, que a terceira revisão aprovou, dizia que toda empresa precisa contratar um substituto antes de dispensar. O parágrafo faz parte de um artigo que só trata de empresas com 100 ou mais empregados, e o TST tem aceitado a dispensa quando a cota continua cumprida.
+- **O que mudamos:** corrigimos as cinco regras, completamos outras e passamos de 110 para 122. A base foi de 31 para 34 normas.
+- **O que levamos:** um parágrafo herda o alcance do artigo. Ler só o parágrafo citado esconde para quem ele vale.
+
+### Uma regra certa hoje pode ficar errada na semana que vem
+
+- **O que aconteceu:** a ficha dizia que a lei do diabetes tipo 1 "passa a valer 180 dias depois de publicada". Era verdade, mas em 26/12/2026 a frase deixaria de ajudar. A regra do Imposto Seletivo nem dizia que ele só começa em 02/02/2027.
+- **O que mudamos:** o programa recusa a ficha que cita uma norma com início marcado e não diz a data.
+- **O que levamos:** prazo contado em dias obriga quem lê a fazer conta. A data pronta é mais clara e não envelhece.
+
+### Decreto antigo em vigor também engana
+
+- **O que aconteceu:** dois decretos da nossa base ainda definem surdez só como perda nos dois ouvidos. Nenhuma ficha os cita, mas a busca poderia trazer a definição antiga para quem não ouve de um lado só.
+- **O que mudamos:** os dois artigos ganharam um alerta que aponta para a lei mais nova.
+- **O que levamos:** revisar as fichas não basta. O RAG busca na base inteira, então o que ninguém cita também precisa de cuidado.
+
+### Quase escrevemos uma regra pela metade sobre o Bolsa Família
+
+- **O que aconteceu:** vários artigos diziam que o Bolsa Família entra na conta da renda do BPC desde 2025. Íamos escrever só isso. Ao procurar uma fonte oficial, achamos uma instrução de junho de 2026 que manda o INSS refazer a conta sem esse valor em alguns casos.
+- **O que mudamos:** a regra traz as duas partes, e o alerta aponta para a instrução do governo.
+- **O que levamos:** muitos sites repetindo a mesma informação não provam que ela está completa. Vale procurar a fonte oficial mais recente antes de escrever.
+
+### O alerta foi parar no artigo errado
+
+- **O que aconteceu:** o Decreto 6.214/2007 tem dois artigos 4: o do decreto, que só revoga normas, e o do regulamento anexo, que fala da renda. O alerta do Bolsa Família apareceu nos dois. Quem percebeu foi a conferência das fichas, que exige achar o trecho em um lugar só.
+- **O que mudamos:** o alerta pode dizer a parte da norma, e o conversor recusa um alerta que não aparece exatamente onde deveria.
+- **O que levamos:** uma regra simples, como "um trecho, um lugar", pega erros que nem tínhamos imaginado.
+
+### Um link da página seria lido como a ementa da lei
+
+- **O que aconteceu:** no Planalto, a Lei 15.588/2026 tem a linha "Produção de efeitos" no topo e embaixo dos capítulos. Nosso leitor pegaria esse link como ementa e como nome do capítulo.
+- **O que mudamos:** o leitor ignora essa linha, e um teste guarda o caso.
+- **O que levamos:** cada página nova pode ter um formato novo. Vale olhar a estrutura dela antes de incluir na lista.

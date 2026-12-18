@@ -28,11 +28,16 @@ NOMES_DOS_TIPOS = {"lei": "Lei", "lei-complementar": "Lei Complementar", "decret
 
 
 class Alerta(BaseModel):
-    """Decisão que muda a aplicação de alguns artigos sem alterar o texto publicado."""
+    """Aviso que muda a leitura de alguns artigos sem alterar o texto publicado.
+
+    Pode ser uma decisão da Justiça, uma instrução do governo ou uma lei mais nova.
+    """
 
     model_config = ConfigDict(extra="forbid")
 
     artigos: list[str] = Field(min_length=1)
+    parte: str = ""  # como "ANEXO", quando a norma tem dois artigos com o mesmo número
+    paragrafo: str = Field(default="", pattern=r"^(§ \d+º?)?$")  # quando só vale para um parágrafo
     texto: str
     fonte: HttpUrl
 
